@@ -1,0 +1,75 @@
+{
+    "org": {
+        "id": "fb3eb234-0ef9-4a8d-b61f-0ff2bb74325f",
+        "slug": "Pritchard",
+        "name": "Pritchard",
+        "types": [
+            null // this is not working as expected, we are getting null value in types array. need to check why it's happening and fix it. it should like a partner or buyer or supplier etc based on the org type.
+        ],
+        "plan": "enterprise",
+        "urn": "orgs/Pritchard",
+        "metadata": {}
+    },
+    "features": [
+        "docs-view"
+    ],
+    "resources": [
+        {
+            "urn": "orgs/Pritchard/locations/IOWA",
+            "type": "location",
+            "id": "725fbca0-7f9b-4805-9323-fd98c458170a"
+        },
+        {
+            "urn": "orgs/Pritchard/locations/NEBRASKA",
+            "type": "location",
+            "id": "d1cbb8e7-5b9c-4a3b-9c8c-1f2e5b6a7c3d"
+        },
+        {
+            "urn": "orgs/Pritchard/departments/sales",
+            "type": "department",
+            "id": "a2f3c4d5-6e7f-8a9b-0c1d-2e3f4a5b6c7d"
+        }
+    ],
+    "resource_tags": [],
+    "relationships": { // this relationships can grow heavily we need to keep that in the mind
+        "upstream": [
+            {
+                "org": {
+                    "id": "612959bf-877f-4889-ab4b-4e8b7445180b",
+                    "slug": "Amerit",
+                    "name": "Amerit"
+                },
+                "connection_type": "partner", // you are adding the partner for all the connectiontypes.
+                "direction": "upstream",
+                "urn": "orgs/Amerit/partners/Pritchard",
+                "expires_at": null
+            }
+        ],
+        "downstream": [
+            {
+                "org": {
+                    "id": "612959bf-877f-4889-ab4b-4e8b7445180b",
+                    "slug": "Amerit",
+                    "name": "Amerit"
+                },
+                "connection_type": "buyer",
+                "direction": "downstream",
+                "urn": "orgs/Pritchard/customers/Amerit",  
+                "expires_at": null
+            }
+        ]
+    },
+    "_meta": {
+        "profile_type": "org",
+        "profile_version": 1,
+        "built_at": "2026-03-25T15:46:49.706Z",
+        "expires_at": "2026-03-26T03:46:49.707Z",
+        "cache_key": "org_profile:fb3eb234-0ef9-4a8d-b61f-0ff2bb74325f",
+        "ttl_seconds": 43200,
+        "invalidation_triggers": [
+            "organisation_relationship",
+            "organisation_product_feature",
+            "resource_tag"
+        ]
+    }
+}

@@ -1,0 +1,120 @@
+
+when user belong to one specific resource that is location in the Organization.
+{
+    "user": {
+        "id": "f3b4f237-f0ca-4da3-a2d2-7bd10c407218",
+        "keycloak_id": "5f844c1a-c44b-47a8-a5eb-14d9d3c21bea",
+        "username": "sainadh@gmail.com",
+        "email": "sainadh@gmail.com",
+        "is_active": true,
+        "tags": [
+            "user test"
+        ],
+        "metadata": {}
+    },
+    "orgs": [
+        {
+            "org": {
+                "id": "fb3eb234-0ef9-4a8d-b61f-0ff2bb74325f",
+                "slug": "Pritchard",
+                "name": "Pritchard",
+                "types": [
+                    null // this is not working as expected, we are getting null value in types array. need to check why it's happening and fix it. it should like a partner or buyer or supplier etc based on the org type.
+                ],
+                "plan": "enterprise"
+            },
+            "groups": [],
+            "scopes": [
+                {
+                    "urn": "orgs/Pritchard/locations/IOWA",
+                    "type": "location",
+                    "id": "725fbca0-7f9b-4805-9323-fd98c458170a",
+                    "roles": [
+                        {
+                            "name": "support_admin",
+                            "source": "direct",
+                            "expires_at": null // this is not required here as well as in the schema, because if the role is assigned directly to the user, then it will not have expires_at field. only when the role is assigned to the user via group then it will have expires_at field to indicate when the role assignment will expire for the user.
+                        }
+                    ],
+                    "permissions": [
+                        "undefined:undefined" // if permissions are not defined for the role, then simply show the empty array instead of showing undefined:undefined.
+                    ]
+                }
+            ],
+            "_meta": {
+                "profile_type": "user",
+                "profile_version": 1,
+                "built_at": "2026-03-25T15:39:48.036Z",
+                "expires_at": "2026-03-25T16:09:48.036Z",
+                "cache_key": "profile:f3b4f237-f0ca-4da3-a2d2-7bd10c407218",
+                "ttl_seconds": 1800,
+                "invalidation_triggers": [
+                    "user_org_role",
+                    "group_member",
+                    "group_org_role",
+                    "role_permission"
+                ]
+            }
+        }
+
+
+
+when user belong to org level not a specific resource.
+{
+            "user": {
+                "id": "f3b4f237-f0ca-4da3-a2d2-7bd10c407218",
+                "keycloak_id": "5f844c1a-c44b-47a8-a5eb-14d9d3c21bea",
+                "username": "sainadh@gmail.com",
+                "email": "sainadh@gmail.com",
+                "is_active": true,
+                "tags": [
+                    "user test"
+                ],
+                "metadata": {}
+            },
+            "orgs": [
+                {
+                    "org": {
+                        "id": "fb3eb234-0ef9-4a8d-b61f-0ff2bb74325f",
+                        "slug": "Pritchard",
+                        "name": "Pritchard",
+                        "types": [
+                            null // this is not working as expected, we are getting null value in types array. need to check why it's happening and fix it. it should like a partner or buyer or supplier etc based on the org type.
+                        ],
+                        "plan": "enterprise"
+                    },
+                    "groups": [],
+                    "scopes": [
+                        {
+                            "urn": "orgs/Pritchard",
+                            "type": "org",
+                            "id": "725fbca0-7f9b-4805-9323-fd98c458170a",
+                            "roles": [
+                                {
+                                    "name": "dealer_admin",
+                                    "source": "direct",
+                                    "expires_at": null // this is not required here as well as in the schema, because if the role is assigned directly to the user, then it will not have expires_at field. only when the role is assigned to the user via group then it will have expires_at field to indicate when the role assignment will expire for the user.
+                                }
+                            ],
+                            "permissions": [
+                                "undefined:undefined" // if permissions are not defined for the role, then simply show the empty array instead of showing undefined:undefined.
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "_meta": {
+                "profile_type": "user",
+                "profile_version": 1,
+                "built_at": "2026-03-25T15:39:48.036Z",
+                "expires_at": "2026-03-25T16:09:48.036Z",
+                "cache_key": "profile:f3b4f237-f0ca-4da3-a2d2-7bd10c407218",
+                "ttl_seconds": 1800,
+                "invalidation_triggers": [
+                    "user_org_role",
+                    "group_member",
+                    "group_org_role",
+                    "role_permission"
+                ]
+            }
+        }

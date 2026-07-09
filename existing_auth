@@ -1,0 +1,329 @@
+/pritchard        sellers/pritchard/* -dealer_admin, executive, retail, sales_admin, sales_suport
+	locations      
+		default
+			LOB
+				retail: admin   - sellers/pritchard/locations/default/LOB/retail: admin
+					*
+				commerical		- sellers/pritchard/locations/default/LOB/commeriails/department/sales : admin ~ salesadmin or sales
+								- sellers/pritchard/locations/default/LOB/commeriails/department/sales : support ~ salesupport
+					*
+	customers
+		sunbelt  - sellers/pritchard/customers/sunbelt* : customer_member /customer_admin
+			*
+	partner
+
+
+
+sellers/pritchard : dealer_admin
+sellers/pritchard/locations or customers or xyz : dealer_admin
+
+
+sellers/pritchard/customers/amerit/*
+sellers/amerit/locations/*
+sellers/amerit/customers/amazon/*
+
+
+1. //user in the multiple customers groups with in the single org, in this case we need to show the the boeing company and vector in the customers. it will ignore the amazon becuase it is not valid role.
+{
+    "profile": {
+        "organizations": [
+            {
+                "organizationId": "6a9fc009-734f-449b-bf1a-ed53b85c9895",
+                "organizationName": "Amerit",
+                "groups": [
+                    {
+                        "urn": "/sellers/Amerit/customers/The Boeing Company",
+                        "groupName": "The Boeing Company",
+                        "groupId": "1f641a23-40f8-4b41-bf37-739359f72801",
+                        "roles": {
+                            "client": [],
+                            "realm": [
+                                "customer_admin"
+                            ]
+                        },
+                        "attributes": {
+                            "type": "customer"
+                        }
+                    },
+                    {
+                        "urn": "/sellers/Amerit/customers/Vector",
+                        "groupName": "The Boeing Company",
+                        "groupId": "1f641a23-40f8-4b41-bf37-73935727684501",
+                        "roles": {
+                            "client": [],
+                            "realm": [
+                                "customer_admin"
+                            ]
+                        },
+                        "attributes": {
+                            "type": "customer"
+                        }
+                    },
+                        {
+                        "urn": "/sellers/Amerit/customers/Amazon",
+                        "groupName": "The Boeing Company",
+                        "groupId": "1f641a23-40f8-4b41-bf37-739321356401",
+                        "roles": {
+                            "client": [],
+                            "realm": [
+                                "customer_member"
+                            ]
+                        },
+                        "attributes": {
+                            "type": "customer"
+                        }
+                    }
+                ],
+                "attributes": {
+                    "tenantId": "2"
+                }
+            }
+        ]
+    }
+}
+
+2. //user in the two groups but one with the customer_admin and dealer_admin, in this is case dealer_admin taking the precedence, so we will be consider as the dealer_admin only, irrespective of the which group they belongs to becuase they belongs to the Same Organization.
+
+{
+    "profile": {
+        "organizations": [
+            {
+                "organizationId": "6a9fc009-734f-449b-bf1a-ed53b85c9895",
+                "organizationName": "Amerit",
+                "groups": [
+                    {
+                        "urn": "/sellers/Amerit/customers/The Boeing Company",
+                        "groupName": "The Boeing Company",
+                        "groupId": "1f641a23-40f8-4b41-bf37-739359f72801",
+                        "roles": {
+                            "client": [],
+                            "realm": [
+                                "customer_admin"
+                            ]
+                        },
+                        "attributes": {
+                            "type": "customer"
+                        }
+                    },
+                    {
+                        "urn": "/sellers/Amerit/locations/coporate/line_of_business/commerial/department/sales",
+                        "groupName": "The Boeing Company",
+                        "groupId": "1f641a23-40f8-4b41-bf37-73935727684501",
+                        "roles": {
+                            "client": [],
+                            "realm": [
+                                "dealer_admin"
+                            ]
+                        },
+                        "attributes": {
+                            "type": "customer"
+                        }
+                    }
+                ],
+                "attributes": {
+                    "tenantId": "2"
+                }
+            }
+        ]
+    }
+}
+
+
+3. //user in the two organizations with the two different roles and groups. in this case expectation he will be only seeing the Amerit as dealer_admin, no need to show the Pritchard organization because they role will be the just admin.
+
+{
+    "profile": {
+        "organizations": [
+            {
+                "organizationId": "6a9fc009-734f-449b-bf1a-ed53b85c9895",
+                "organizationName": "Amerit",
+                "groups": [
+                    {
+                        "urn": "/sellers/Amerit/locations/coporate/line_of_business/commerial/department/sales",
+                        "groupName": "The Boeing Company",
+                        "groupId": "1f641a23-40f8-4b41-bf37-73935727684501",
+                        "roles": {
+                            "client": [],
+                            "realm": [
+                                "dealer_admin"
+                            ]
+                        },
+                        "attributes": {
+                            "type": "customer"
+                        }
+                    }
+                ],
+                "attributes": {
+                    "tenantId": "2"
+                }
+            },
+                   {
+                "organizationId": "6a9fc009-734f-449b-bf1a-ed53342b85c98956565",
+                "organizationName": "Pritchard",
+                "groups": [
+                    {
+                        "urn": "/sellers/Pritchard/locations/Boston",
+                        "groupName": "Boston",
+                        "groupId": "1f641a23-40f8-4b41-334bf37-342145345",
+                        "roles": {
+                            "client": [],
+                            "realm": [
+                                "admin"
+                            ]
+                        },
+                        "attributes": {
+                            "type": "location"
+                        }
+                    }
+                ],
+                "attributes": {
+                    "tenantId": "1"
+                }
+            }
+        ]
+    }
+}
+
+
+
+4. //when user in the two organization, have two valid roles, inthis case we need to show the organization switcher, switch between amerit and pritchard, also dealer_admin role in the amerit he need to show the dealer_admin features, and in the pritchard he have the dealer_admin role so we will be having the features in the both ogranizations.
+{
+    "profile": {
+        "organizations": [
+            {
+                "organizationId": "6a9fc009-734f-449b-bf1a-ed53b85c9895",
+                "organizationName": "Amerit",
+                "groups": [
+                    {
+                        "urn": "/sellers/Amerit/locations/coporate/line_of_business/commerial/department/sales",
+                        "groupName": "The Boeing Company",
+                        "groupId": "1f641a23-40f8-4b41-bf37-73935727684501",
+                        "roles": {
+                            "client": [],
+                            "realm": [
+                                "dealer_admin"
+                            ]
+                        },
+                        "attributes": {
+                            "type": "customer"
+                        }
+                    }
+                ],
+                "attributes": {
+                    "tenantId": "2"
+                }
+            },
+                   {
+                "organizationId": "6a9fc009-734f-449b-bf1a-ed53342b85c98956565",
+                "organizationName": "Pritchard",
+                "groups": [
+                    {
+                        "urn": "/sellers/Pritchard/locations/Boston",
+                        "groupName": "Boston",
+                        "groupId": "1f641a23-40f8-4b41-334bf37-342145345",
+                        "roles": {
+                            "client": [],
+                            "realm": [
+                                "dealer_admin"
+                            ]
+                        },
+                        "attributes": {
+                            "type": "location"
+                        }
+                    }
+                ],
+                "attributes": {
+                    "tenantId": "1"
+                }
+            }
+        ]
+    }
+}
+
+
+5. //when user in the two organization with the valid roles which is the dealer_admin and customer_admin roles. in this case in amerit he will be the dealer_admin so org admin persona and in pritchards he will be the customer_admin so customer admin persona. right when he switch the org persona should change based on the group and valid role.
+{
+    "profile": {
+        "organizations": [
+            {
+                "organizationId": "6a9fc009-734f-449b-bf1a-ed53b85c9895",
+                "organizationName": "Amerit",
+                "groups": [
+                    {
+                        "urn": "/sellers/Amerit/locations/coporate/line_of_business/commerial/department/sales",
+                        "groupName": "The Boeing Company",
+                        "groupId": "1f641a23-40f8-4b41-bf37-73935727684501",
+                        "roles": {
+                            "client": [],
+                            "realm": [
+                                "dealer_admin"
+                            ]
+                        },
+                        "attributes": {
+                            "type": "customer"
+                        }
+                    }
+                ],
+                "attributes": {
+                    "tenantId": "2"
+                }
+            },
+                   {
+                "organizationId": "6a9fc009-734f-449b-bf1a-ed53342b85c98956565",
+                "organizationName": "Pritchard",
+                "groups": [
+                    {
+                        "urn": "/sellers/Pritchard/customers/amazon",
+                        "groupName": "amazon",
+                        "groupId": "1f641a23-40f8-4b41-334bf37-342145345",
+                        "roles": {
+                            "client": [],
+                            "realm": [
+                                "customer_admin"
+                            ]
+                        },
+                        "attributes": {
+                            "type": "customer"
+                        }
+                    }
+                ],
+                "attributes": {
+                    "tenantId": "1"
+                }
+            }
+        ]
+    }
+}
+
+
+
+we have four valid roles as of now that is shaed_authz_platform_admi, organization_admin, customer_admin and partner_admin.
+each have thier own persona's, we are just trying to introduce a multiple tenancy concept.
+
+
+
+/sellers/Amerit/customers -- dealer_admin
+/sellers/Amerit/*
+/sellers/Amerit/locations/* 
+/sellers/Amerit/partners/*
+
+/sellers/Amerit/locations/* -- dealer_admin, executive (No Authz)
+
+/sellers/Amerit/customers/Boeing -- customer_admin               --------------Correct
+									customer_member
+
+
+									/customers/*  -- specific customer data
+									/partners/* --specific partner data
+
+
+									/locations -- show all
+									/customers/corporate  - show all
+									/sellers/Amerit  - show all
+
+
+									current implementation:
+									/sellers/Amerit  - show all
+									/sellers/locations/*  -show all
+									/sellers/customer -show all
+									/sellers/customers/{customerx} -show only customer x data

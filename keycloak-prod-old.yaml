@@ -1,0 +1,526 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  annotations:
+    checksum/configmap-env-vars: 410f4c0de95f1c87d5fcf96d1609f6a35cdd65210f59f3e34aef544163508f13
+    checksum/secrets: 723cd0de4e8cb3667974942f778324f6456a63abe603c34ebd5a7114b2f9c0db
+  creationTimestamp: "2026-06-06T08:59:55Z"
+  generateName: keycloak-prod-
+  generation: 1
+  labels:
+    app.kubernetes.io/app-version: 26.2.5
+    app.kubernetes.io/component: keycloak
+    app.kubernetes.io/instance: keycloak-prod
+    app.kubernetes.io/managed-by: Helm
+    app.kubernetes.io/name: keycloak
+    app.kubernetes.io/version: 26.2.5
+    apps.kubernetes.io/pod-index: "1"
+    controller-revision-hash: keycloak-prod-7c44d449fc
+    helm.sh/chart: keycloak-24.7.4
+    statefulset.kubernetes.io/pod-name: keycloak-prod-1
+    topology.kubernetes.io/region: us-east1
+    topology.kubernetes.io/zone: us-east1-d
+  name: keycloak-prod-1
+  namespace: keycloak
+  ownerReferences:
+  - apiVersion: apps/v1
+    blockOwnerDeletion: true
+    controller: true
+    kind: StatefulSet
+    name: keycloak-prod
+    uid: 10afbe0a-c868-409b-8d4e-a5ee67e9b034
+  resourceVersion: "1780736557607183024"
+  selfLink: /api/v1/namespaces/keycloak/pods/keycloak-prod-1
+  uid: a77fcac6-7d95-4ae6-94d6-fee458904a68
+spec:
+  affinity:
+    podAntiAffinity:
+      preferredDuringSchedulingIgnoredDuringExecution:
+      - podAffinityTerm:
+          labelSelector:
+            matchLabels:
+              app.kubernetes.io/instance: keycloak-prod
+              app.kubernetes.io/name: keycloak
+          topologyKey: kubernetes.io/hostname
+        weight: 1
+  automountServiceAccountToken: true
+  containers:
+  - env:
+    - name: KUBERNETES_NAMESPACE
+      valueFrom:
+        fieldRef:
+          apiVersion: v1
+          fieldPath: metadata.namespace
+    - name: BITNAMI_DEBUG
+      value: "false"
+    - name: KC_BOOTSTRAP_ADMIN_PASSWORD_FILE
+      value: /opt/bitnami/keycloak/secrets/admin-password
+    - name: KEYCLOAK_DATABASE_PASSWORD_FILE
+      value: /opt/bitnami/keycloak/secrets/db-db-password
+    - name: KEYCLOAK_HTTP_RELATIVE_PATH
+      value: /
+    - name: KC_SPI_ADMIN_REALM
+      value: master
+    - name: KEYCLOAK_DATABASE_VENDOR
+      value: postgresql
+    - name: KEYCLOAK_DATABASE_HOST
+      value: 10.37.192.3
+    - name: KEYCLOAK_DATABASE_PORT
+      value: "5432"
+    - name: KEYCLOAK_DATABASE_NAME
+      value: keycloak
+    - name: KEYCLOAK_DATABASE_USER
+      value: keycloak-prod
+    - name: KEYCLOAK_HOSTNAME_STRICT
+      value: "false"
+    - name: KEYCLOAK_PROXY_HEADERS
+      value: xforwarded
+    - name: KEYCLOAK_ENABLE_HEALTH_ENDPOINTS
+      value: "true"
+    - name: KEYCLOAK_PRODUCTION
+      value: "true"
+    - name: KEYCLOAK_CACHE_TYPE
+      value: ispn
+    - name: KEYCLOAK_CACHE_STACK
+      value: kubernetes
+    - name: KC_SPI_EVENTS_LISTENER_SHAED_SOURCEWELL_VALIDATOR_API_URL
+      value: >-
+        https://pritchard-sourcewell-verification-api-prod-180634496801.us-central1.run.app/validate
+    - name: KC_SPI_EVENTS_LISTENER_SHAED_SOURCEWELL_VALIDATOR_API_SECRET
+      valueFrom:
+        secretKeyRef:
+          key: sourcewell-validation-api-secret
+          name: sourcewell-validation-api-secret
+    - name: KC_SPI_EVENTS_LISTENER_SHAED_SOURCEWELL_VALIDATOR_PNI_SYNC_URL
+      value: >-
+        https://pni-dashboard-backend-prod-v1-180634496801.us-east1.run.app/api/v1/authz-sync/sync-organisation
+    - name: KC_SPI_EVENTS_LISTENER_SHAED_SOURCEWELL_VALIDATOR_MARKETPLACE_SYNC_URL
+      value: >-
+        https://production-commercial-ev-2azd45r5.uc.gateway.dev/authz-sync/sync-organisation
+    - name: KC_SPI_EVENTS_LISTENER_SHAED_SOURCEWELL_VALIDATOR_TOKEN_URL
+      value: https://keycloak.shaed.ai/realms/SHAED/protocol/openid-connect/token
+    - name: KC_SPI_EVENTS_LISTENER_SHAED_SOURCEWELL_VALIDATOR_M2M_CLIENT_ID
+      value: shaed-m2m
+    - name: KC_SPI_EVENTS_LISTENER_SHAED_SOURCEWELL_VALIDATOR_M2M_CLIENT_SECRET
+      valueFrom:
+        secretKeyRef:
+          key: shaed-m2m-secret
+          name: shaed-m2m-secret
+    - name: KC_SPI_EVENTS_LISTENER_SHAED_AMPLITUDE_API_KEY
+      valueFrom:
+        secretKeyRef:
+          key: amplitude-api-key
+          name: amplitude-api-key
+    - name: KC_SPI_EVENTS_LISTENER_SHAED_AMPLITUDE_ENV
+      value: prod
+    envFrom:
+    - configMapRef:
+        name: keycloak-prod-env-vars
+    - secretRef:
+        name: keycloak-db-secret
+    image: >-
+      us-east1-docker.pkg.dev/arcane-transit-357411/shaed-keycloak/keycloak:26.2.0-shaed-31
+    imagePullPolicy: Always
+    livenessProbe:
+      failureThreshold: 3
+      initialDelaySeconds: 300
+      periodSeconds: 1
+      successThreshold: 1
+      tcpSocket:
+        port: http
+      timeoutSeconds: 5
+    name: keycloak
+    ports:
+    - containerPort: 8080
+      name: http
+      protocol: TCP
+    - containerPort: 7800
+      name: discovery
+      protocol: TCP
+    readinessProbe:
+      failureThreshold: 3
+      httpGet:
+        path: /realms/master
+        port: http
+        scheme: HTTP
+      initialDelaySeconds: 30
+      periodSeconds: 10
+      successThreshold: 1
+      timeoutSeconds: 1
+    resources:
+      limits:
+        cpu: "3"
+        memory: 3500Mi
+      requests:
+        cpu: "3"
+        memory: 3500Mi
+    securityContext:
+      allowPrivilegeEscalation: false
+      capabilities:
+        drop:
+        - ALL
+      privileged: false
+      readOnlyRootFilesystem: true
+      runAsGroup: 1001
+      runAsNonRoot: true
+      runAsUser: 1001
+      seLinuxOptions: {}
+      seccompProfile:
+        type: RuntimeDefault
+    terminationMessagePath: /dev/termination-log
+    terminationMessagePolicy: File
+    volumeMounts:
+    - mountPath: /tmp
+      name: empty-dir
+      subPath: tmp-dir
+    - mountPath: /bitnami/keycloak
+      name: empty-dir
+      subPath: app-volume-dir
+    - mountPath: /opt/bitnami/keycloak/conf
+      name: empty-dir
+      subPath: app-conf-dir
+    - mountPath: /opt/bitnami/keycloak/lib/quarkus
+      name: empty-dir
+      subPath: app-quarkus-dir
+    - mountPath: /opt/bitnami/keycloak/data
+      name: empty-dir
+      subPath: app-data-dir
+    - mountPath: /opt/bitnami/keycloak/providers
+      name: empty-dir
+      subPath: app-providers-dir
+    - mountPath: /opt/bitnami/keycloak/themes
+      name: empty-dir
+      subPath: app-themes-dir
+    - mountPath: /opt/bitnami/keycloak/secrets
+      name: keycloak-secrets
+    - mountPath: /var/run/secrets/kubernetes.io/serviceaccount
+      name: kube-api-access-9kt2p
+      readOnly: true
+  dnsPolicy: ClusterFirst
+  enableServiceLinks: true
+  hostname: keycloak-prod-1
+  initContainers:
+  - args:
+    - "-ec"
+    - >
+      . /opt/bitnami/scripts/liblog.sh
+
+
+      info "Copying writable dirs to empty dir"
+
+      # In order to not break the application functionality we need to make some
+
+      # directories writable, so we need to copy it to an empty dir volume
+
+      cp -r --preserve=mode,timestamps /opt/bitnami/keycloak/lib/quarkus
+      /emptydir/app-quarkus-dir
+
+      cp -r --preserve=mode,timestamps /opt/bitnami/keycloak/data
+      /emptydir/app-data-dir
+
+      cp -r --preserve=mode,timestamps /opt/bitnami/keycloak/providers
+      /emptydir/app-providers-dir
+
+      cp -r --preserve=mode,timestamps /opt/bitnami/keycloak/themes
+      /emptydir/app-themes-dir
+
+      info "Copy operation completed"
+    command:
+    - /bin/bash
+    image: >-
+      us-east1-docker.pkg.dev/arcane-transit-357411/shaed-keycloak/keycloak:26.2.0-shaed-31
+    imagePullPolicy: Always
+    name: prepare-write-dirs
+    resources:
+      limits:
+        cpu: "3"
+        memory: 3500Mi
+      requests:
+        cpu: "3"
+        memory: 3500Mi
+    securityContext:
+      allowPrivilegeEscalation: false
+      capabilities:
+        drop:
+        - ALL
+      privileged: false
+      readOnlyRootFilesystem: true
+      runAsGroup: 1001
+      runAsNonRoot: true
+      runAsUser: 1001
+      seLinuxOptions: {}
+      seccompProfile:
+        type: RuntimeDefault
+    terminationMessagePath: /dev/termination-log
+    terminationMessagePolicy: File
+    volumeMounts:
+    - mountPath: /emptydir
+      name: empty-dir
+    - mountPath: /var/run/secrets/kubernetes.io/serviceaccount
+      name: kube-api-access-9kt2p
+      readOnly: true
+  - args:
+    - "-ec"
+    - |
+      echo "Copying conf directory to empty dir..."
+      if [ -d /opt/bitnami/keycloak/conf ]; then
+        cp -r /opt/bitnami/keycloak/conf /emptydir/app-conf-dir
+        echo "Conf directory copied successfully"
+        ls -la /emptydir/app-conf-dir/
+      else
+        echo "Warning: /opt/bitnami/keycloak/conf does not exist"
+      fi
+    command:
+    - /bin/bash
+    image: >-
+      us-east1-docker.pkg.dev/arcane-transit-357411/shaed-keycloak/keycloak:26.2.0
+    imagePullPolicy: Always
+    name: copy-conf-dir
+    resources:
+      limits:
+        cpu: 500m
+        memory: 512Mi
+      requests:
+        cpu: 100m
+        memory: 128Mi
+    securityContext:
+      allowPrivilegeEscalation: false
+      readOnlyRootFilesystem: true
+      runAsGroup: 1001
+      runAsNonRoot: true
+      runAsUser: 1001
+    terminationMessagePath: /dev/termination-log
+    terminationMessagePolicy: File
+    volumeMounts:
+    - mountPath: /emptydir
+      name: empty-dir
+    - mountPath: /var/run/secrets/kubernetes.io/serviceaccount
+      name: kube-api-access-9kt2p
+      readOnly: true
+  nodeName: gke-shaed-production-c2-standard-4-78782085-mfz0
+  preemptionPolicy: PreemptLowerPriority
+  priority: 0
+  restartPolicy: Always
+  schedulerName: default-scheduler
+  securityContext:
+    fsGroup: 1001
+    fsGroupChangePolicy: Always
+  serviceAccount: keycloak-prod
+  serviceAccountName: keycloak-prod
+  subdomain: keycloak-prod-headless
+  terminationGracePeriodSeconds: 30
+  tolerations:
+  - effect: NoExecute
+    key: node.kubernetes.io/not-ready
+    operator: Exists
+    tolerationSeconds: 300
+  - effect: NoExecute
+    key: node.kubernetes.io/unreachable
+    operator: Exists
+    tolerationSeconds: 300
+  volumes:
+  - emptyDir: {}
+    name: empty-dir
+  - name: keycloak-secrets
+    projected:
+      defaultMode: 420
+      sources:
+      - secret:
+          name: keycloak-prod
+      - secret:
+          items:
+          - key: db-password
+            path: db-db-password
+          name: keycloak-db-secret
+  - name: kube-api-access-9kt2p
+    projected:
+      defaultMode: 420
+      sources:
+      - serviceAccountToken:
+          expirationSeconds: 3607
+          path: token
+      - configMap:
+          items:
+          - key: ca.crt
+            path: ca.crt
+          name: kube-root-ca.crt
+      - downwardAPI:
+          items:
+          - fieldRef:
+              apiVersion: v1
+              fieldPath: metadata.namespace
+            path: namespace
+status:
+  conditions:
+  - lastProbeTime: null
+    lastTransitionTime: "2026-06-06T09:00:52Z"
+    observedGeneration: 1
+    status: "True"
+    type: PodReadyToStartContainers
+  - lastProbeTime: null
+    lastTransitionTime: "2026-06-06T09:02:06Z"
+    observedGeneration: 1
+    status: "True"
+    type: Initialized
+  - lastProbeTime: null
+    lastTransitionTime: "2026-06-06T09:02:37Z"
+    observedGeneration: 1
+    status: "True"
+    type: Ready
+  - lastProbeTime: null
+    lastTransitionTime: "2026-06-06T09:02:37Z"
+    observedGeneration: 1
+    status: "True"
+    type: ContainersReady
+  - lastProbeTime: null
+    lastTransitionTime: "2026-06-06T08:59:55Z"
+    observedGeneration: 1
+    status: "True"
+    type: PodScheduled
+  containerStatuses:
+  - allocatedResources:
+      cpu: "3"
+      memory: 3500Mi
+    containerID: >-
+      containerd://d74be3874ccec943c348eba87908ee6afb40ff4c3c952eca170a4530425dc373
+    image: >-
+      us-east1-docker.pkg.dev/arcane-transit-357411/shaed-keycloak/keycloak:26.2.0-shaed-31
+    imageID: >-
+      us-east1-docker.pkg.dev/arcane-transit-357411/shaed-keycloak/keycloak@sha256:c58ed496b04f48a15e21f2ddd44d918813a7c252fc838cd2e3ef07dd3d29b682
+    lastState: {}
+    name: keycloak
+    ready: true
+    resources:
+      limits:
+        cpu: "3"
+        memory: 3500Mi
+      requests:
+        cpu: "3"
+        memory: 3500Mi
+    restartCount: 0
+    started: true
+    state:
+      running:
+        startedAt: "2026-06-06T09:02:06Z"
+    user:
+      linux:
+        gid: 1001
+        supplementalGroups:
+        - 1001
+        uid: 1001
+    volumeMounts:
+    - mountPath: /tmp
+      name: empty-dir
+    - mountPath: /bitnami/keycloak
+      name: empty-dir
+    - mountPath: /opt/bitnami/keycloak/conf
+      name: empty-dir
+    - mountPath: /opt/bitnami/keycloak/lib/quarkus
+      name: empty-dir
+    - mountPath: /opt/bitnami/keycloak/data
+      name: empty-dir
+    - mountPath: /opt/bitnami/keycloak/providers
+      name: empty-dir
+    - mountPath: /opt/bitnami/keycloak/themes
+      name: empty-dir
+    - mountPath: /opt/bitnami/keycloak/secrets
+      name: keycloak-secrets
+    - mountPath: /var/run/secrets/kubernetes.io/serviceaccount
+      name: kube-api-access-9kt2p
+      readOnly: true
+      recursiveReadOnly: Disabled
+  hostIP: 10.142.0.87
+  hostIPs:
+  - ip: 10.142.0.87
+  initContainerStatuses:
+  - allocatedResources:
+      cpu: "3"
+      memory: 3500Mi
+    containerID: >-
+      containerd://6b0ee621aac23cc57fdbc52d0a294938f2617a366f53d7c9c94134c2758997ff
+    image: >-
+      us-east1-docker.pkg.dev/arcane-transit-357411/shaed-keycloak/keycloak:26.2.0-shaed-31
+    imageID: >-
+      us-east1-docker.pkg.dev/arcane-transit-357411/shaed-keycloak/keycloak@sha256:c58ed496b04f48a15e21f2ddd44d918813a7c252fc838cd2e3ef07dd3d29b682
+    lastState: {}
+    name: prepare-write-dirs
+    ready: true
+    resources:
+      limits:
+        cpu: "3"
+        memory: 3500Mi
+      requests:
+        cpu: "3"
+        memory: 3500Mi
+    restartCount: 0
+    started: false
+    state:
+      terminated:
+        containerID: >-
+          containerd://6b0ee621aac23cc57fdbc52d0a294938f2617a366f53d7c9c94134c2758997ff
+        exitCode: 0
+        finishedAt: "2026-06-06T09:00:52Z"
+        reason: Completed
+        startedAt: "2026-06-06T09:00:52Z"
+    user:
+      linux:
+        gid: 1001
+        supplementalGroups:
+        - 1001
+        uid: 1001
+    volumeMounts:
+    - mountPath: /emptydir
+      name: empty-dir
+    - mountPath: /var/run/secrets/kubernetes.io/serviceaccount
+      name: kube-api-access-9kt2p
+      readOnly: true
+      recursiveReadOnly: Disabled
+  - allocatedResources:
+      cpu: 100m
+      memory: 128Mi
+    containerID: >-
+      containerd://ed5e627af068ae2d015ef49d6378097207262af4e786a74fa25deab2320dac0c
+    image: >-
+      us-east1-docker.pkg.dev/arcane-transit-357411/shaed-keycloak/keycloak:26.2.0
+    imageID: >-
+      us-east1-docker.pkg.dev/arcane-transit-357411/shaed-keycloak/keycloak@sha256:cd05525f9bf5769371411bca12e3af7282573cb04e61bfbee1aa9b43ff55614e
+    lastState: {}
+    name: copy-conf-dir
+    ready: true
+    resources:
+      limits:
+        cpu: 500m
+        memory: 512Mi
+      requests:
+        cpu: 100m
+        memory: 128Mi
+    restartCount: 0
+    started: false
+    state:
+      terminated:
+        containerID: >-
+          containerd://ed5e627af068ae2d015ef49d6378097207262af4e786a74fa25deab2320dac0c
+        exitCode: 0
+        finishedAt: "2026-06-06T09:01:56Z"
+        reason: Completed
+        startedAt: "2026-06-06T09:01:56Z"
+    user:
+      linux:
+        gid: 1001
+        supplementalGroups:
+        - 1001
+        uid: 1001
+    volumeMounts:
+    - mountPath: /emptydir
+      name: empty-dir
+    - mountPath: /var/run/secrets/kubernetes.io/serviceaccount
+      name: kube-api-access-9kt2p
+      readOnly: true
+      recursiveReadOnly: Disabled
+  observedGeneration: 1
+  phase: Running
+  podIP: 10.124.1.8
+  podIPs:
+  - ip: 10.124.1.8
+  qosClass: Burstable
+  startTime: "2026-06-06T08:59:56Z"

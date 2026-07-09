@@ -1,0 +1,26 @@
+TODO: 21/5/2026
+
+1. Fix the Aggregate API. by adding the viewer_id give to chandru
+2. Prepare Prod DB, Cloud Run and Redis for Prod
+3. migrate the prod customers from keycloak and partners from the OTM DB to Onboarding service, we might already will be having the script but we need to check and trigger the APIs of org invite or connection to create the resources so that it will in background it will try to syncup the with the OTM. (we will migrate the user also with the admin role and we will attach to the appropriate org)
+4. keycloak nonprod update. and based on that we will decide to update in the prod or not.
+5. We need to prod the Prod by Thursday night.
+
+
+
+TODO 5/23/2026
+1. bulk upload spreadsheet should store in the bucket for back tracking.
+2. migrate the orgs into the onboarding service from the PNI data. only orgs also of now later we will add the users
+
+TODO 5/23/2026
+1. Missing items from migration:
+	Amerit internal user 
+	Amerit orgs
+	Amerit Buyer users
+	
+	Pritchard upfitter users(excluded the Pritchard.com, shaed.ai, shaedev.com) and migrated only the actual customers with the proper domain.
+	Pritchard buyer users migration
+	
+
+TODO: 5/27/2026
+1. Missed adding the restrict at the bulk load template, when ever they choose the all from list it should only consider the oem associated dealers only not all dealers which are available in the system.

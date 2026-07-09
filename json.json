@@ -1,0 +1,108 @@
+{
+  "exp": 1781904518,
+  "iat": 1781850560,
+  "auth_time": 1781818118,
+  "jti": "onrtrt:b4763896-8c92-a5e8-908e-4efb3bc4fdd3",
+  "iss": "https://nonprod-keycloak.shaed.ai/realms/SHAED",
+  "aud": [
+    "deal-jacket-ui",
+    "account"
+  ],
+  "sub": "d61c4a21-72ac-401e-98e7-03f0e0240c90",
+  "typ": "Bearer",
+  "azp": "shaed-stellantis-portal",
+  "sid": "XymWE_gi5hGTXur60ZdS5xbT",
+  "acr": "0",
+  "allowed-origins": [
+    "https://dev-stellantis.web.app",
+    "http://localhost:*",
+    "https://idp-validator-tool.web.app",
+    "http://localhost:3000/*",
+    "https://dev-stellantis.shaed.ai",
+    "https://uat-stellantis.web.app",
+    "https://stellantispro1.ai",
+    "http://localhost:3001",
+    "http://localhost:8000",
+    "http://localhost:3000",
+    "http://localhost:5173"
+  ],
+  "realm_access": {
+    "roles": [
+      "shaed_authz_platform_admin",
+      "offline_access",
+      "dealer_admin",
+      "uma_authorization",
+      "default-roles-shaed"
+    ]
+  },
+  "resource_access": {
+    "deal-jacket-ui": {
+      "roles": [
+        "finance"
+      ]
+    },
+    "account": {
+      "roles": [
+        "manage-account",
+        "manage-account-links",
+        "view-profile"
+      ]
+    }
+  },
+  "scope": "openid email profile",
+  "email_verified": true,
+  "profile": {
+    "user": {
+      "id": "d834323f-d97b-4ad2-ab4f-e65b23187c56",
+      "email": "sai.gosukula@shaed.ai",
+      "first_name": "Sai",
+      "last_name": "Gosukula1",
+      "is_active": true,
+      "tags": [],
+      "metadata": {
+        "testing ": "attributes sync",
+        "contextual_roles": [
+          "context:roles",
+          "5b099de0-ffbb-4eac-b59a-13d248e69ba1:6d7addec-7040-482f-8c74-d226f1c0340f:dealer_admin"
+        ]
+      }
+    },
+    "orgs": [
+      {
+        "org": {
+          "id": "0b0a000f-9ce5-4d9e-9c09-3c23b8a3a8bf",
+          "slug": "testing-qa-sai",
+          "name": "testing-qa-sai",
+          "types": [
+            "seller"
+          ],
+          "plan": "free"
+        },
+        "groups": [],
+        "scopes": [
+          {
+            "urn": "orgs/testing-qa-sai",
+            "type": "org",
+            "id": "0b0a000f-9ce5-4d9e-9c09-3c23b8a3a8bf",
+            "name": "testing-qa-sai",
+            "roles": [
+              {
+                "name": "admin",
+                "source": "direct",
+                "permissions": [
+                  "write:org"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+      
+        ]
+      },
+  "name": "Sai Gosukula",
+  "preferred_username": "sai.gosukula@shaed.ai",
+  "given_name": "Sai",
+  "family_name": "Gosukula",
+  "email": "sai.gosukula@shaed.ai"
+}

@@ -1,0 +1,36 @@
+1. email content when stellantis org invite other org to network, primary contact getting this email:
+Stellantis has invited testing1-051526 to join the SHAED Onboarding Platform.
+STELLANTIS
+PRO ONE
+ 
+Hello, Testing1 051626
+You've been invited by Stellantis to join the SHAED Onboarding Platform.
+
+Stellantis has added testing1-051526 to their network on SHAED. As the primary contact, log in to complete your organisation's profile and get started.
+
+Organisation	testing1-051526
+Invited by	Stellantis
+Contact email	testing1-051626@grr.la
+Access your account
+Access Your Account
+
+
+2. email content when stellantis org invite other buyer org via seller org to network.
+Stellantis has invited testing2-051626 to join the SHAED Onboarding Platform.
+STELLANTIS
+PRO ONE
+ 
+Hello, testing2 051626
+You've been invited by Stellantis to join the SHAED Onboarding Platform.
+
+Stellantis has added testing2-051626 to their network on SHAED through testing1-051526, who will be your day-to-day onboarding partner. As the primary contact, log in to complete your organisation's profile and get started.
+
+Organisation	testing2-051626
+Invited by	Stellantis
+Assigned dealer	testing1-051526
+Contact email	testing2-051626@grr.la
+Access your account
+Access Your Account
+
+
+

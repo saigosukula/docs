@@ -1,0 +1,20 @@
+i think we no need the what we can do the with the downstream and upstream because I feel it is self explanator.
+so no need of the maintaining the relationship_permission_policy table I feel(you check).
+
+example:
+I belongs to the sunbelt org, I'm expecting the sunbelt org things to my profile.
+and also I also need to know where the sunbelt is getting or sending for data filtering when ever application login happening.
+
+
+
+then we are expecting two profiles one is user profile and org profile:
+
+for user profile: we need to have the authorization is related to the user. like groups, orgs, resources, roles, permissions and user tags, placeholder for metadata if exists.
+
+for org profile:  we need to have the org context that is org enabled product features, org relationships, resource tags, placeholder metadata if exist.
+
+NOTE:
+1. user can belongs to multiple orgs.
+2. we are providing urns and id for application team to use.(how we will be forming the urns: for assigned org, based on the which resource he is in we will having the urn that is orgs/Pritchard or if i specifically belong to the location iowa then orgs/Pritchard/locations/iowa or any specific department then orgs/Pritchard/departments/finance or under org under location under deparment then orgs/Pritchard/locations/iowa/departments/finance) expecting is should be the dynamic based on the type of resource(check the schema of resources and org)
+if it comes to the relationships with the orgs based on the relation type we need to act that is Prichard is getting vehicles from the truck country then my urn would be the orgs/truck country/customers/Pritchard in upstream
+if Pritchard selling to the amerit then orgs/Pritchard/customers/amerit in downstream this should be dynamic based on the relationship type.

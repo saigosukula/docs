@@ -1,0 +1,347 @@
+{
+  "user": {
+    "id": "usr_abc123",
+    "keycloak_id": "kc-uuid-abc",
+    "username": "jdoe",
+    "email": "jdoe@amerit.com",
+    "is_active": true,
+    "tags": ["fleet-manager", "enterprise"]
+  },
+
+  "profile": {
+    "org_contexts": [
+      {
+        "org": {
+          "id": "org_amerit",
+          "slug": "amerit",
+          "name": "Amerit Fleet Solutions",
+          "type": "seller",
+          "plan_type": "enterprise",
+          "features": ["fleet-tracking", "invoicing", "analytics"]
+        },
+
+        "resources": [
+          {
+            "urn": "orgs/amerit",
+            "type": "org",
+            "roles": [
+              { "name": "dealer_admin", "source": "direct", "expires_at": null }
+            ],
+            "permissions": [
+              "read:org", "manage:users", "manage:roles",
+              "manage:locations", "view:reports"
+            ]
+          },
+          {
+            "urn": "orgs/amerit/locations/iowa",
+            "type": "location",
+            "roles": [
+              { "name": "location_manager", "source": "direct", "expires_at": null }
+            ],
+            "permissions": [
+              "read:location", "write:location",
+              "manage:staff", "view:location_reports"
+            ]
+          },
+          {
+            "urn": "orgs/amerit/locations/iowa/departments/finance",
+            "type": "department",
+            "roles": [
+              {
+                "name": "finance_manager",
+                "source": "group:finance-leads",
+                "expires_at": "2027-01-01T00:00:00Z"
+              }
+            ],
+            "permissions": [
+              "read:invoices", "approve:invoices",
+              "export:financials", "manage:budgets"
+            ]
+          }
+        ],
+
+        "groups": [
+          {
+            "id": "grp_finance_leads",
+            "name": "Finance Leads",
+            "roles_granted": ["finance_manager"],
+            "resource_urn": "orgs/amerit/locations/iowa/departments/finance",
+            "expires_at": "2027-01-01T00:00:00Z"
+          }
+        ],
+
+        "org_graph_context": {
+          "upstream": [
+            {
+              "org": { "id": "org_pritchard", "slug": "pritchard" },
+              "urn": "orgs/pritchard/customers/amerit",
+              "connection_type": "seller_to_buyer",
+              "perspective": "child",
+              "expires_at": null,
+              "permissions": [
+                "read:seller_catalog",
+                "create:purchase_order",
+                "read:own_orders",
+                "raise:dispute"
+              ]
+            }
+          ],
+          "downstream": [
+            {
+              "org": { "id": "org_boeing", "slug": "boeing" },
+              "urn": "orgs/amerit/customers/boeing",
+              "connection_type": "seller_to_buyer",
+              "perspective": "parent",
+              "expires_at": null,
+              "permissions": [
+                "read:buyer_org",
+                "create:order",
+                "read:buyer_resources",
+                "manage:invoices"
+              ]
+            },
+            {
+              "org": { "id": "org_amazon", "slug": "amazon" },
+              "urn": "orgs/amerit/upfitters/amazon",
+              "connection_type": "upfitting",
+              "perspective": "parent",
+              "expires_at": "2027-06-01T00:00:00Z",
+              "permissions": [
+                "read:upfitter_catalog",
+                "submit:upfit_request",
+                "track:upfit_status"
+              ]
+            }
+          ]
+        }
+      },
+
+      {
+        "org": {
+          "id": "org_sunbelt",
+          "slug": "sunbelt",
+          "name": "Sunbelt Rentals",
+          "type": "buyer",
+          "plan_type": "starter",
+          "features": ["fleet-tracking"]
+        },
+
+        "resources": [
+          {
+            "urn": "orgs/sunbelt/locations/texas",
+            "type": "location",
+            "roles": [
+              { "name": "manager", "source": "direct", "expires_at": null }
+            ],
+            "permissions": [
+              "read:location", "write:location", "manage:staff"
+            ]
+          }
+        ],
+
+        "groups": [],
+
+        "org_graph_context": {
+          "upstream": [
+            {
+              "org": { "id": "org_pritchard", "slug": "pritchard" },
+              "urn": "orgs/pritchard/customers/sunbelt",
+              "connection_type": "seller_to_buyer",
+              "perspective": "child",
+              "expires_at": null,
+              "permissions": [
+                "read:seller_catalog",
+                "create:purchase_order",
+                "read:own_orders"
+              ]
+            }
+          ],
+          "downstream": []
+        }
+      }
+    ]
+  },
+
+  "_meta": {
+    "profile_version": 4,
+    "built_at": "2026-03-16T10:00:00Z",
+    "expires_at": "2026-03-16T11:00:00Z",
+    "invalidation_token": "sha256:a3f9bc...",
+    "invalidation_triggers": [
+      "user_org_role",
+      "group_member",
+      "group_org_role",
+      "role_permission",
+      "organisation_relationship"
+    ]
+  }
+}
+
+
+
+
+Amerit Org type[seller,buyer]
+we need add a userX
+
+relationships:
+Pritchard sells to Amerit ~ pritchard->amerit as buyer  ~ /sellers/Pritchard/customer/amerit
+Amerit sells to Amazon, boeing ~ amerit -> amazon and boeing as seller ~ /sellers/amerit/customer/amazon, boeing
+
+onboarding: userx into the amerit org, no specific resource(locations, departments) | dealer_admin
+
+userX profile:
+
+//userX login into PNI, want to place a 100 vehicle for his customers.
+
+org:{
+amerit
+resources:
+[{
+ urn:org/amerit
+type:org
+},
+{
+urn:org/amerit/location/NY
+type:location
+}]
+}
+
+
+
+// flow
+upsteam: Pritchard seller
+downsteam: amazon, stream
+
+org/sunbelt 
+
+sunbelt: userY customer pritchad
+
+
+pritchard-> org/sunbelt -> truckCountry(seller) -> sai(buyer)
+
+
+
+
+
+
+
+
+
+Org: sunbelt
+type: [buyer, seller]
+location: [NY] 
+Role: Admin
+
+I want buy from Pritchard and sell to amazon
+
+org/amerit/locations/iowa
+org/amerit/locations/iowa
+
+
+organisation_relationship
+Parent	Child	Type
+Truck Country	Boeing	seller_to_buyer
+pritchard	amerit	seller_to_buyer
+amerit	Boeing	seller_to_buyer
+amerit	amazon	seller_to_buyer
+
+
+
+Org ~ buyer, seller, partner
+
+org1 ->org2 : seller pritchard sells the amerit 
+
+org2 -> org3 : seller amerit sells to the amazon
+
+org3 -> org1 : amazon sells to pritchard
+
+org2 -> org3 : amerit partner to the amazon
+
+{
+  "profile": {
+    "org_contexts": [
+      {
+        "org": {
+          "id": "org_amerit",
+          "slug": "amerit"
+        },
+
+        "resources": [
+          {
+            "urn": "org/amerit",
+            "type": "org",
+            "roles": ["dealer_admin"]
+          },
+          {
+            "urn": "org/amerit/locations/iowa",
+            "type": "location",
+            "roles": ["location_manager"]
+          },
+          {
+            "urn": "org/amerit/locations/iowa/departments/finance",
+            "type": "department",
+            "roles": ["finance_manager"]
+          }
+        ],
+
+        "org_graph_context": {
+          "upstream": [
+            {
+              "org": {
+                "slug": "pritchard"
+              },
+              "urn": "orgs/pritchard/customers/amerit",
+              "connection_type": "seller_to_buyer"
+            }
+          ],
+          "downstream": [
+            {
+              "org": {
+                "slug": "boeing"
+              },
+              "urn": "orgs/amerit/customers/boeing",
+              "connection_type": "seller_to_buyer"
+            },
+            {
+              "org": {
+                "slug": "amazon"
+              },
+              "urn": "orgs/amerit/upfitters/amazon",
+              "connection_type": "upfitting"
+            }
+          ]
+        }
+      },
+
+      {
+        "org": {
+          "id": "org_sunbelt",
+          "slug": "sunbelt"
+        },
+
+        "resources": [
+          {
+            "urn": "org/sunbelt/locations/texas",
+            "type": "location",
+            "roles": ["manager"]
+          }
+        ],
+
+        "org_graph_context": {
+          "upstream": [
+            {
+              "org": {
+                "slug": "pritchard"
+              },
+              "urn": "orgs/pritchard/customers/sunbelt",
+              "connection_type": "seller_to_buyer"
+            }
+          ],
+          "downstream": []
+        }
+      }
+    ]
+  }
+}
+
+
