@@ -1,0 +1,20 @@
+name,slug,types,connection_type,is_active,otm_order_count,otm_class,org_id
+UTILIMASTER,utilimaster,{upfitter},seller_to_upfitter,t,10890,partner,d2baa0fa-7774-4267-93fc-a312f38fbb70
+CSP,csp,{upfitter},seller_to_upfitter,t,1467,partner,4b019748-9479-47f5-8aa3-4663e9812219
+curry supply,curry-supply,"{buyer,upfitter}",seller_to_buyer,t,312,partner,3a033ca2-7569-47bc-9a09-95a263319e7c
+KNAPHEIDE,knapheide,"{upfitter,body_manufacturer,equipment_manufacturer}",seller_to_upfitter,t,187,partner,56dd7307-6ec9-40f1-bd54-07d5c847ea83
+mobility works,mobility-works,"{buyer,upfitter}",seller_to_buyer,t,149,fleet_account,6f674073-47da-4c95-bfec-0a81a1f40ff6
+VALEW TRUCK BODIES,valew-truck-bodies,{upfitter},seller_to_upfitter,t,120,partner,5ffec42b-a454-40a1-8438-60debd71a795
+LEDWELL,ledwell,{upfitter},seller_to_upfitter,t,116,partner,f74b6632-9bae-4402-8c8d-6e6f219ba946
+READING,reading,{upfitter},seller_to_upfitter,f,116,partner,86a8a394-35e3-48ac-a965-90363f8f5152
+Time Manufacturing Company,time-manufacturing-company,{equipment_manufacturer},seller_to_equipment_manufacturer,f,47,fleet_account,fd199551-6fc2-4b92-9bb0-236fd01cc990
+NATIONAL FLEET SERVICES,national-fleet-services,{upfitter},seller_to_upfitter,t,41,partner,7891630e-03f0-454c-84da-42dca9953e91
+MORGAN,morgan,{upfitter},seller_to_upfitter,t,21,partner,32c450e6-192d-4507-96f3-4f8f93f6c1f4
+HIWAY TRUCK EQUIP,hiway-truck-equip,{upfitter},seller_to_upfitter,t,19,partner,efbc90d0-da3f-4231-97df-03d9b35f2272
+stellar industries,stellar-industries,"{buyer,upfitter}",seller_to_buyer,t,19,partner,2a70020c-1109-4c0a-96dc-31fd390ad1cd
+versalift east,versalift-east,"{buyer,upfitter}",seller_to_buyer,t,18,partner,8c31df70-98ec-4755-ac27-24f096698823
+Orlando Dodge,orlando-dodge,{upfitter},seller_to_upfitter,t,10,partner,47abcf17-cef4-4cce-ab78-42defab52a6a
+SMART TRUCK EQUIPMENT,smart-truck-equipment,{upfitter},seller_to_upfitter,t,5,partner,d7835afe-4172-4acb-8790-0d999bf1ce3c
+GENERAL TRUCK BODY,general-truck-body,{upfitter},seller_to_upfitter,t,4,partner,015c7c70-7510-4215-a704-0b4a1ea66e5a
+stellar truck and trailer,stellar-truck-and-trailer,"{buyer,upfitter}",seller_to_buyer,t,2,partner,25c0b8af-8828-4423-a47f-5842cc2ec6ec
+SUREFITTERS,surefitters,{upfitter},seller_to_upfitter,t,1,partner,ea8c358e-f2eb-451d-aa7c-b4fb2b15164e

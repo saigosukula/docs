@@ -1,0 +1,246 @@
+name,order_count,match,org_name,org_slug,org_id,org_types
+3mp enterprise,76,slug,3mp enterprise,3mp-enterprise,b4868b1a-c16f-4949-aa3d-5095960ed36d,{buyer}
+702 Logistics LLC,5,slug,702 Logistics LLC,702-logistics-llc,02924748-f6cb-4d35-b78d-2989227d35a3,{buyer}
+A1 Air Conditioning & Heating LLC,2,slug,A1 Air Conditioning & Heating LLC,a1-air-conditioning-heating-llc,40f58e8c-c9cb-4917-8019-fa472fcc626e,{buyer}
+A4 Holdings LLC,1,exact,A4 Holdings LLC,a4-holdings,3132de11-d6fc-41bf-9b6a-6f777c1abb2b,{buyer}
+abm equipment,1,slug,abm equipment,abm-equipment,56819817-3e6b-4c3d-9c8f-9a7c2ceda555,{buyer}
+Ace Logistics & Transport LLC,3,slug,Ace Logistics & Transport LLC,ace-logistics-transport-llc,47176502-45b1-45b9-825d-fed959caac5f,{buyer}
+action car rental,196,slug,action car rental,action-car-rental,eb0112b5-cc46-45b3-b248-eac3c4fb6927,{buyer}
+adkins trucks equipment co,3,slug,adkins trucks equipment co,adkins-trucks-equipment-co,029dae10-99f2-468b-a518-8fd6f1e4621f,{buyer}
+all american ford,115,slug,all american ford,all-american-ford,4e8ee544-0127-4d15-9c2c-0882164597bf,{buyer}
+All Four LLC,117,slug,All Four LLC,all-four-llc,343d58f8-4257-4f2f-b110-012e6da79c54,{buyer}
+alliant energy,28,slug,alliant energy,alliant-energy,c97413ea-b5dd-4110-93a1-97dbc9b13ec2,{buyer}
+American Reliance Industries,1,slug,American Reliance Industries,american-reliance-industries,6d613179-137d-4034-b29f-d0d58b937709,{buyer}
+ampm,38,slug,ampm,ampm,4669fdf0-ceda-473f-b84b-417799e97f5f,{buyer}
+applied graphix solutions llc,36,slug,applied graphix solutions llc,applied-graphix-solutions-llc,fd7ba90d-48bb-4e7c-a314-91a1a6ded10b,{buyer}
+Aspen Equipment Co,1,slug,Aspen Equipment Co,aspen-equipment-co,e4281c21-c44d-4187-afb2-b86cece69876,{buyer}
+atlanta wrecker,235,slug,atlanta wrecker,atlanta-wrecker,d7c4071c-a14e-4383-a59f-bedde3f5d3cd,{buyer}
+Atlas Fleet Solutions,10,slug,Atlas Fleet Solutions,atlas-fleet-solutions,2a70a4f9-9383-45d1-8c67-248e5df3bab6,{buyer}
+bc group,22,slug,bc group,bc-group,b7b9181b-8994-4af5-bdc2-9b54671e84e0,{buyer}
+Beebe Drain & Sewer Co,3,slug,Beebe Drain & Sewer Co,beebe-drain-sewer-co,79c57938-f983-4a9d-905e-4353c8a6a69b,{buyer}
+beltway,31,slug,beltway,beltway,4d35ee80-0696-41ca-bec9-4e71f686012f,{buyer}
+Bethco Solutions Incorporated,5,slug,Bethco Solutions Incorporated,bethco-solutions-incorporated,7da37c0f-8399-44e4-a503-2319f071c6c6,{buyer}
+betterway group,25,slug,betterway group,betterway-group,46b7cc5d-7b65-4a45-a1ce-26ac775eb964,{buyer}
+Big Red Logistics LLC,1,slug,Big Red Logistics LLC,big-red-logistics-llc,12f883cb-20a8-4e4a-b332-70adedd6501f,{buyer}
+Black Crest Holdings LLC,2,exact,Black Crest Holdings LLC,black-crest-holdings,b4a1dc2e-e86c-4cfe-b448-8467377893b8,{buyer}
+"Blackridge Home Services Group, LLC",2,slug,"Blackridge Home Services Group, LLC",blackridge-home-services-group-llc,082f2e4c-4c7c-407b-ba73-64a3594ccb84,{buyer}
+Blazer logistics,10,slug,Blazer logistics,blazer-logistics,d8d5fa22-3e6e-433a-9b30-eb728ad1eb7f,{buyer}
+Blues Air Services Inc,4,exact,Blues Air Services Inc,blues-air-services,53c3b1fd-8d03-450f-b984-20d67988c5df,{buyer}
+Blue Tide Services,1,none,,,,
+Bmac Hvac Inc,2,slug,Bmac Hvac Inc,bmac-hvac-inc,b16be03f-06d9-4b18-af03-7a148ba8fd66,{buyer}
+Boyer & Pentek Inc,1,slug,Boyer & Pentek Inc,boyer-pentek-inc,fb54fc18-dedd-4fea-abcb-08208fa3123e,{buyer}
+Bright Futures Overstock LLC,1,slug,Bright Futures Overstock LLC,bright-futures-overstock-llc,23ec7248-8f97-4374-89b6-e9b409e02611,{buyer}
+btdt,17,slug,btdt,btdt,f8eae933-f603-419e-bde7-bd974bc27233,{buyer}
+carco,3,slug,carco,carco,2a4914f7-f946-4a60-a183-a73c27ebc8df,{buyer}
+Career and Recovery Resources Inc,2,slug,Career and Recovery Resources Inc,career-and-recovery-resources-inc,21bcf634-e76d-49e8-89c0-64a36ac06645,{buyer}
+Cargo Fleet Co LLC,8,none,,,,
+Casteel Plumbing LLC,2,exact,Casteel Plumbing LLC,casteel-plumbing,ae08d42c-4000-4aed-9f19-037552e47f7a,{buyer}
+CBJB Team LLC,3,slug,CBJB Team LLC,cbjb-team-llc,3b6f6b17-7ff8-42a5-9cfb-e2c57f5689db,{buyer}
+cit trucks,19,slug,cit trucks,cit-trucks,8f54faff-f1a6-4cee-b108-92ba17553657,{buyer}
+city of mason city,1,slug,city of mason city,city-of-mason-city,5e50d1a7-c0de-4ade-b440-ab2e7d9aadc9,{buyer}
+clear lake boats,1,slug,clear lake boats,clear-lake-boats,2cef8571-3ee8-4cd4-a2e1-ca14fdd12731,{buyer}
+colony tire,7,slug,colony tire,colony-tire,33ca7f4a-e72f-4517-b3ef-df15c59c1eb6,{buyer}
+Connelly Water Conditioning Of Sioux Falls Inc,2,slug,Connelly Water Conditioning Of Sioux Falls Inc,connelly-water-conditioning-of-sioux-falls-inc,aded577f-5a57-4704-a01a-f9b43cd60a0e,{buyer}
+Cool Beans Heating & Air LLC,2,slug,Cool Beans Heating & Air LLC,cool-beans-heating-air-llc,a3c7e1ef-fb7b-4a78-912e-25614c5c230c,{buyer}
+corpusa tour LLC,20,slug,corpusa tour LLC,corpusa-tour-llc,a8ae6c1b-220a-4670-97e0-b153ab154d3a,{buyer}
+crawford,29,slug,crawford,crawford,90b14c73-414f-49aa-9d20-b15476656b31,{buyer}
+Customer First Logistics LLC,5,slug,Customer First Logistics LLC,customer-first-logistics-llc,d33e9323-096b-4216-aa0b-6dcb1e0fa3b6,{buyer}
+custom truck one source,1,slug,custom truck one source,custom-truck-one-source,6f82a7bc-e895-4bf5-91b0-173704ef93bd,{buyer}
+Daffodil Plumbing,3,slug,Daffodil Plumbing,daffodil-plumbing,20c4cb98-4d96-4348-9c7f-d1550391b8fd,{buyer}
+Dakota Fleet LLC,10,slug,Dakota Fleet LLC,dakota-fleet-llc,83b171c1-eab1-4481-b0f5-77d5d500e9c9,{buyer}
+danzi,1,slug,danzi,danzi,558641d6-79f7-4606-9b82-038752b7c517,{buyer}
+Darts Delivery Services LLC,5,slug,Darts Delivery Services LLC,darts-delivery-services-llc,0efc82b1-083c-473c-9da4-3b7e08fb0f76,{buyer}
+dave and matt vans,141,slug,dave and matt vans,dave-and-matt-vans,4ffb3719-3347-4ffb-9f04-b8b67c06d759,{buyer}
+DB Concrete,1,slug,DB Concrete,db-concrete,e4b08d49-f0ef-4159-acf2-43440e356f77,{buyer}
+db redux investor llc,1,slug,db redux investor llc,db-redux-investor-llc,f5a9eeb2-c8a9-4ab2-acd3-fa5ac1d42e86,{buyer}
+DDS Legacy Services Inc,2,none,,,,
+desert cab,5,slug,desert cab,desert-cab,b235b344-dc37-4530-a0c0-7a242623ee27,{buyer}
+"donaldson company, inc",2,slug,"donaldson company, inc",donaldson-company-inc,d94a4e7a-372d-4c91-af03-e0b231b14086,{buyer}
+Door Desk Deliveries LLC,7,slug,Door Desk Deliveries LLC,door-desk-deliveries-llc,a73963b8-a00c-4f9f-846a-d314b2b2d8f7,{buyer}
+Double Arrow LLC,1,exact,Double Arrow LLC,double-arrow,a85a0bc0-0187-4b82-93d6-4c857677ab9f,{buyer}
+dw investments,23,slug,dw investments,dw-investments,34d87703-2d7f-40ac-91fe-8e1123e44f5f,{buyer}
+East Coast Truck & Trailer,13,slug,East Coast Truck & Trailer,east-coast-truck-trailer,21c48ce2-902e-4451-a448-4c8a8eeb57ed,{buyer}
+eastern wrecker,39,slug,eastern wrecker,eastern-wrecker,5984ae32-7714-4809-9957-ee11bdc60942,{buyer}
+Edelman Plumbing Services LLC,3,slug,Edelman Plumbing Services LLC,edelman-plumbing-services-llc,fc5de4b5-adf5-4e3b-b50b-4d65ab8471c8,{buyer}
+Emerald & Azalea Inc,1,exact,Emerald & Azalea Inc,emerald-azalea,85f73db1-54dc-4b87-af41-d7b658fbb9dd,{buyer}
+Empower Mobility,1,slug,Empower Mobility,empower-mobility,fe0505db-ac15-419c-8af2-b70c71f53d41,{buyer}
+Enterprise Fleet Management,22,slug,enterprise fleet management,enterprise-fleet-management,0b50a782-4a3b-4bcb-a819-5067ac68260d,{buyer}
+equipmentshare,1623,slug,equipmentshare,equipmentshare,faca54d1-5dec-4fe6-a5c4-a2d9843d1e43,{buyer}
+EQ Ventures LLC,1,exact,EQ Ventures LLC,eq-ventures,8dcd75ee-c237-439b-9a98-416d4854eb6b,{buyer}
+eti,15,slug,eti,eti,c667a968-a46a-4a5e-a544-1d175e4a18d8,{buyer}
+Euro Ti Inc,1,slug,Euro Ti Inc,euro-ti-inc,36ceca32-10d4-492f-a112-94b976e3ef8d,{buyer}
+ezk liquidators,20,slug,ezk liquidators,ezk-liquidators,09c10334-14ba-4dfd-88b4-dca7dcbf89d5,{buyer}
+Faithful Service Company,1,exact,Faithful Service Company,faithful-service,ec4c54b1-f2b1-4eda-b8d3-67f35707a0e2,{buyer}
+Feed My Sheep,2,slug,Feed My Sheep,feed-my-sheep,34705ce0-2366-4448-98fb-2227c41f63f5,{buyer}
+Feller Fleet,19,slug,Feller Fleet,feller-fleet,59aca83c-a3bd-47a3-ae23-ca8026c9f54a,{buyer}
+fenton mobility products inc,1,slug,fenton mobility products inc,fenton-mobility-products-inc,422d3f3d-fdd7-4265-97b1-63a96a34f011,{buyer}
+ff acquisition group,20,slug,ff acquisition group,ff-acquisition-group,ef9f9824-c776-420d-8c6f-ab612aef3a80,{buyer}
+Finno Minnow Dobis Aromis LLC,2,slug,Finno Minnow Dobis Aromis LLC,finno-minnow-dobis-aromis-llc,d28bffce-a77e-4278-94f9-698a107530b5,{buyer}
+fitzgerald,42,slug,fitzgerald,fitzgerald,8aa1bb7f-72aa-4ad9-a74d-cd5c04f10ac3,{buyer}
+Force 10 Logistics LLC,10,slug,Force 10 Logistics LLC,force-10-logistics-llc,7e8cb05c-9633-482b-84ba-20f6d3b124f0,{buyer}
+"Fortuna Versus, Inc",2,slug,"Fortuna Versus, Inc",fortuna-versus-inc,a19528b7-359b-4d73-9bc7-c3629749efdf,{buyer}
+fr conversions,2618,slug,fr conversions,fr-conversions,6d0fb6ef-4eb1-41f6-9e8a-8f5a6a3d94eb,{buyer}
+Freedom Logistics Inc,54,slug,Freedom Logistics Inc,freedom-logistics-inc,fe1c9b22-9889-4eba-8926-264420789785,{buyer}
+freeland ram,25,slug,freeland ram,freeland-ram,dbfbe190-3e4d-4b6b-8adf-cdf5d6c92a74,{buyer}
+Frontline Solutions Group,1,slug,Frontline Solutions Group,frontline-solutions-group,ae133ea1-05e2-475f-acd8-b0c39b3fdfa5,{buyer}
+"Frontrunner Bus Group, Inc.",683,slug,"Frontrunner Bus Group, Inc.",frontrunner-bus-group-inc,32cc5390-e776-4315-a140-e5854d3ff0c1,{buyer}
+Gate Pass,24,slug,Gate Pass,gate-pass,4f3568d8-2575-4871-84f0-517ee1975e74,{buyer}
+Gateway Opco Inc,2,slug,Gateway Opco Inc,gateway-opco-inc,e814316a-ff54-47e4-8268-1fd590c17535,{buyer}
+Glynn Companies LLC,1,exact,Glynn Companies LLC,glynn-companies,c8bf9676-0c27-4506-b118-c851b8ce381c,{buyer}
+Grabill Plumbing,6,slug,Grabill Plumbing,grabill-plumbing,8fd79a01-b849-4eaa-a9a1-abd5602b3ce3,{buyer}
+grand design,306,slug,grand design,grand-design,2163fd3f-e776-42e0-b0bc-5fa022937992,{buyer}
+green wave llc,2,slug,green wave llc,green-wave-llc,151d1505-2474-4e30-a1c1-2b7f5dd7150b,{buyer}
+Handyman OKC LLC,4,slug,Handyman OKC LLC,handyman-okc-llc,dfecf5f3-2a92-4f0a-853f-b12cef2b506a,{buyer}
+Happy Delivery,8,slug,Happy Delivery,happy-delivery,f0f1998c-6083-433f-91f1-4403f7303f0e,{buyer}
+harrison diesel solutions,4,slug,harrison diesel solutions,harrison-diesel-solutions,bd94a067-a9ce-4a99-8a3a-3e4dd26862a9,{buyer}
+haugland,17,slug,haugland,haugland,f6011386-92d1-4987-a593-c9cf511f9c5b,{buyer}
+hawkeye wreckers,1,slug,hawkeye wreckers,hawkeye-wreckers,d5f2e62e-badf-4f05-b1d3-875dc0543585,{buyer}
+healthy water,2,slug,healthy water,healthy-water,1a8ec598-4ddb-47d8-af28-f3307c2ea883,{buyer}
+hendrick chrysler dodge jeep ram fiat of concord,50,slug,hendrick chrysler dodge jeep ram fiat of concord,hendrick-chrysler-dodge-jeep-ram-fiat-of-concord,21905d96-3760-4d56-98c4-c0a8e71299f8,{buyer}
+H&H Capital Management LLC,1,slug,H&H Capital Management LLC,h-h-capital-management-llc,d9324473-9c7c-45ac-97ae-e5807b6e2cbf,{buyer}
+HiEq Logistics,5,slug,HiEq Logistics,hieq-logistics,11d09f1a-cf27-4d8e-bab9-0dd797a81df7,{buyer}
+High Distinction Logistics LLC,1,slug,High Distinction Logistics LLC,high-distinction-logistics-llc,114bbbe8-3d34-46ec-b445-556b62e8d138,{buyer}
+hoglund bus,3,slug,hoglund bus,hoglund-bus,6d8000bf-cc90-4e51-a327-01db93f89731,{buyer}
+Holman,8,slug,holman,holman,e009d6e6-e150-47b0-8e99-64b0f98cda44,{buyer}
+hoover's hatchery,1,slug,hoover's hatchery,hoover-s-hatchery,91b415b9-484c-4b8b-948a-284d5c4eed9e,{buyer}
+Hp Partners Inc,5,slug,Hp Partners Inc,hp-partners-inc,a908004b-725d-43ba-9cf3-3e0dea2f0096,{buyer}
+hub mobility group,20,slug,hub mobility group,hub-mobility-group,a3c27a2c-b34b-4df2-9f58-3f3d017f5642,{buyer}
+IBR Logistics LLC,5,slug,IBR Logistics LLC,ibr-logistics-llc,bc7c0c93-d245-4b62-a079-570d788c42e7,{buyer}
+IM Fleet LTD,453,slug,IM Fleet LTD,im-fleet-ltd,23cad789-ef55-4aa3-ad48-c923a320f49f,{buyer}
+Inner City Logistics,30,slug,Inner City Logistics,inner-city-logistics,08dc9288-b412-40bc-bb4f-cf45dead34dd,{buyer}
+Innovative Deliveries,32,slug,Innovative Deliveries,innovative-deliveries,baaede57-7801-4484-b5c9-6afea52e508e,{buyer}
+Intrepid Delivery,10,slug,Intrepid Delivery,intrepid-delivery,585b091b-6c8b-4179-91a3-50c34300abc0,{buyer}
+iowa lake regional water,1,slug,iowa lake regional water,iowa-lake-regional-water,0a881788-f628-4fd5-8d4a-b5deef8180b9,{buyer}
+ipan logistics,2,slug,ipan logistics,ipan-logistics,9c6b901e-2053-46f1-b4dd-575cd7a6c046,{buyer}
+Ironwood Property Services,4,slug,Ironwood Property Services,ironwood-property-services,46a17faf-1ee9-4ff1-8575-ea84f190d11b,{buyer}
+Islandwide Auto Sales LLC,2,exact,Islandwide Auto Sales LLC,islandwide-auto-sales,0b351e48-5e92-45c5-9737-d47378444654,{seller}
+James Lease,1,slug,James Lease,james-lease,30c2ba75-e692-49bb-8525-2f7bc6a0d651,{buyer}
+Janet Stribling,1,slug,Janet Stribling,janet-stribling,91b7fb6c-3970-4b4d-acdd-288de68db652,{buyer}
+jerrdan,5,slug,jerrdan,jerrdan,94ff080a-a8d4-4e84-aaac-4a9e3dba07cc,{buyer}
+Johnston Investments,2,slug,Johnston Investments,johnston-investments,676d01bb-4826-44e3-a50a-c92d139a59e8,{buyer}
+Judge Delivery Partners LLC,5,slug,Judge Delivery Partners LLC,judge-delivery-partners-llc,370e827f-b520-4c11-a3e7-7d65ca6c3efe,{buyer}
+Just In Time Plumbing,2,none,,,,
+Kessler Transport LLC,1,slug,Kessler Transport LLC,kessler-transport-llc,9abed9e1-27d6-4d39-a296-b2054ec78dae,{buyer}
+kingbee vans,3002,slug,kingbee vans,kingbee-vans,e2cebb2b-dfe4-4fba-b8df-b1511bdfd49f,{buyer}
+lawncrafters llc,2,slug,lawncrafters llc,lawncrafters-llc,721023a4-62b0-4c4b-83bf-43940a49e7fa,{buyer}
+LBM Last Mile Logistics LLC,4,slug,LBM Last Mile Logistics LLC,lbm-last-mile-logistics-llc,88406e5c-8d53-4da1-893b-bc7e7f81ea5d,{buyer}
+lodi truck and equipment,5,slug,lodi truck and equipment,lodi-truck-and-equipment,63c42c19-b284-4bfc-ac14-b1d9e780fa04,{buyer}
+Logan Family Holdings,2,slug,Logan Family Holdings,logan-family-holdings,d8771733-a4f6-4ed8-9ca4-5a1d5f2a2fa9,{buyer}
+Lolo Rentals,1,slug,Lolo Rentals,lolo-rentals,fbc84206-9f9d-406a-b684-b0fdc0637d2d,{buyer}
+LTW Logistics Llc,3,slug,LTW Logistics Llc,ltw-logistics-llc,fea6b257-db42-49f9-8629-d6e3ca084837,{buyer}
+Marigold Pest Services,2,slug,Marigold Pest Services,marigold-pest-services,b4924a03-85a2-463d-802d-42a44d046131,{buyer}
+matthews motors,1,slug,matthews motors,matthews-motors,906fca76-26d4-4f59-aebf-f90bae2177bf,{buyer}
+"michlig ag solutions, inc",1,slug,"michlig ag solutions, inc",michlig-ag-solutions-inc,44e71434-ceaf-4fd7-8ccb-1cc83e0cfbc5,{buyer}
+midco,8,slug,midco,midco,f6c1b868-87f8-453c-8fcd-f6052cc957e2,{buyer}
+Midsouth Elite Home Services,2,slug,Midsouth Elite Home Services,midsouth-elite-home-services,9deea021-492f-450a-9a4c-d008fb46d112,{buyer}
+Midwest Fence & Gate Company,3,slug,Midwest Fence & Gate Company,midwest-fence-gate-company,0b281c99-25b4-4d29-99fc-33c62ad6597c,{buyer}
+Miles Raleigh LLC,3,slug,Miles Raleigh LLC,miles-raleigh-llc,6b60a13c-4a2e-444a-933c-a3770825ab3a,{buyer}
+mobility works,149,slug,mobility works,mobility-works,6f674073-47da-4c95-bfec-0a81a1f40ff6,"{buyer,upfitter}"
+model 1,546,slug,model 1,model-1,bdf1936a-2d5e-4f7e-aa65-bca282c1b1dd,{buyer}
+Moosty Express LLC,5,exact,Moosty Express LLC,moosty-express,1f20fe0e-6e40-473f-87c7-2be60ebe781d,{buyer}
+morgan olson,10,slug,morgan olson,morgan-olson,a44db313-3a5f-4634-979a-63fe99b9a855,{buyer}
+mr michaels,2,slug,mr michaels,mr-michaels,0e1a3648-4261-4302-884d-787cfc9ae523,{buyer}
+murphy tractor and equipment co inc,1,slug,murphy tractor and equipment co inc,murphy-tractor-and-equipment-co-inc,98ce9759-5f30-426e-bef6-118aa7f895ec,{buyer}
+national delivery services association llc,1967,slug,national delivery services association llc,national-delivery-services-association-llc,a3806446-a885-4826-a879-824bf2d541ba,{buyer}
+national van builder,11,slug,national van builder,national-van-builder,5b907bb5-cadd-49e5-90ac-d37108dbd0d2,{buyer}
+nelson truck,21,slug,nelson truck,nelson-truck,4741a2c0-e172-494c-9bc1-7c30a692a8e9,{buyer}
+Nexair Home Services LLC,7,slug,Nexair Home Services LLC,nexair-home-services-llc,30dc3955-8ae1-48f0-b0f7-3416ae3e7adf,{buyer}
+nichols fleet,9,slug,nichols fleet,nichols-fleet,a722227e-df49-4a88-a3b0-e74227f352a7,{buyer}
+NJ Plumbing Services Inc,5,slug,NJ Plumbing Services Inc,nj-plumbing-services-inc,0bd36f52-0dbd-4787-b6fb-738fac872e1b,{buyer}
+Nomadic Enterprise,1,none,,,,
+noovo,378,slug,noovo,noovo,da3a3f95-48f7-4727-a336-3ec434f3f317,{buyer}
+nussbaum equipment,17,slug,nussbaum equipment,nussbaum-equipment,90fbce4c-07fd-4431-8300-5f4f43ea703f,{buyer}
+"OM SHRI, LLC",2,slug,"OM SHRI, LLC",om-shri-llc,a79e44ec-6462-48aa-9286-06e7a8eec3bd,{buyer}
+on the move,23,slug,on the move,on-the-move,ed00d733-6f0d-43fb-8f90-e80ba1bc243e,{buyer}
+On Time Logistics,2,slug,On Time Logistics,on-time-logistics,7749dff1-f31b-46ea-b55d-bac699d9ce2e,{buyer}
+"Oregon Roads, Inc",1,slug,"Oregon Roads, Inc",oregon-roads-inc,d495219b-8aaa-4f37-aa2b-a4e89f60d910,{buyer}
+P1 Logistics LLC,3,slug,P1 Logistics LLC,p1-logistics-llc,ed42270f-9663-4146-844e-f6d2db725f3b,{buyer}
+Panther Packages,5,slug,Panther Packages,panther-packages,c2aad148-168d-4031-a064-0d5b6d825ef1,{buyer}
+Passel Farms,17,slug,Passel Farms,passel-farms,69496ea9-a3dc-49a1-aed0-c9199ad74b35,{buyer}
+Patel Logistics,20,slug,Patel Logistics Inc,patel-logistics,c4616c31-f0c6-4f33-9473-2a5045295cf9,{buyer}
+pearce services,252,slug,pearce services,pearce-services,c86eed2a-8b6a-428a-a36d-5102e344be10,{buyer}
+Pella Companies,9,slug,Pella Companies,pella-companies,653676f3-50b7-42d0-952c-e303915fb610,{buyer}
+performance construction and engineering,1,slug,performance construction and engineering,performance-construction-and-engineering,29b447c8-acf1-4dd1-ad40-053ddcafca81,{buyer}
+Perrin Drilling,1,slug,Perrin Drilling,perrin-drilling,0a948d39-d22d-4fcd-9d48-e202e550d506,{buyer}
+Peterson Construction,1,slug,Peterson Construction,peterson-construction,8d7b80d8-d1f9-42b6-bab9-407706d6f25c,{buyer}
+Phantom Fleet LLC,7,exact,Phantom Fleet LLC,phantom-fleet,62fc865d-1ac4-498d-ba01-c00fd654b0ac,{buyer}
+piece of cake,30,slug,piece of cake,piece-of-cake,92655fe0-b50a-4b84-94b2-ef9b79705820,{buyer}
+Plagge Seeds LLC,1,slug,Plagge Seeds LLC,plagge-seeds-llc,609497a6-3952-453e-a91d-cde5ec571d23,{buyer}
+Podium Logistics LLC,1,slug,Podium Logistics LLC,podium-logistics-llc,45b82e2e-a9b7-4139-a95f-008ae9902743,{buyer}
+Praught Farms,1,slug,Praught Farms,praught-farms,b00d1540-3dbf-42fc-91a4-315c704e5d6f,{buyer}
+Price is Right Rental,2,slug,Price is Right Rental,price-is-right-rental,fed33f0c-5c3e-4851-894b-7bd63053f79b,{buyer}
+Profit Effect Holding Company LLC dba Benjamin Franklin Plumbing,2,slug,Profit Effect Holding Company LLC dba Benjamin Franklin Plumbing,profit-effect-holding-company-llc-dba-benjamin-franklin-plumbing,5f9c50a7-5f8f-4355-9cb1-d75cf4a079a0,{buyer}
+rava ranches inc,6,slug,rava ranches inc,rava-ranches-inc,cf334518-2f57-4cb9-bc77-253b95420dd8,{buyer}
+Red Rabit,4,slug,Red Rabit,red-rabit,92f81d5f-33e0-470f-bfaf-dc5f92731bee,{buyer}
+red's rental,16,slug,red's rental,red-s-rental,87c3dcfd-31dd-4414-8386-90052ed75c45,{buyer}
+reith hauling llc,1,slug,reith hauling llc,reith-hauling-llc,29cc25ad-da7a-454a-a1bc-295730383eda,{buyer}
+Reliant Electric LLC,1,slug,Reliant Electric LLC,reliant-electric-llc,14901559-dfdb-4aca-898a-baa14fb28ac9,{buyer}
+reno ryde,3,slug,reno ryde,reno-ryde,07fd835b-61cf-4f14-b3d6-d2e34967a79a,{buyer}
+republic services,110,slug,republic services,republic-services,075e2758-20a4-46f1-9fc8-2d4a1e2c5837,{buyer}
+Reyes HVAC Solutions LLC,2,slug,Reyes HVAC Solutions LLC,reyes-hvac-solutions-llc,65350d86-6596-404a-b5ef-2e0754234acf,{buyer}
+ricks auto sales,59,slug,ricks auto sales,ricks-auto-sales,3cf157f2-1dc3-4bb5-b42d-df224152a5a5,{buyer}
+ritchie bros auctioneers,1,slug,ritchie bros auctioneers,ritchie-bros-auctioneers,06151e87-3efc-4938-8f2a-4955a7e5e24d,{buyer}
+ROAM RENTAL CAR,186,slug,ROAM RENTAL CAR,roam-rental-car,a3ad2635-4812-469c-906a-d46c52994032,{buyer}
+Robinson Cornerstone Solutions LLC,3,slug,Robinson Cornerstone Solutions LLC,robinson-cornerstone-solutions-llc,26497107-2d59-4884-815c-2d8817e5b9b3,{buyer}
+rocky mountain,55,slug,rocky mountain,rocky-mountain,dc322a40-c9bc-4c3d-b8e2-8f5267de7d72,{buyer}
+ryder,1,slug,ryder,ryder,709d3bd5-6319-47ce-9b2c-faa03777140b,{buyer}
+Sabil & Sons,1,slug,Sabil & Sons,sabil-sons,a3f96e37-15b9-42bd-8fb8-d9f23218e3d9,{buyer}
+santa claus fleet,57,slug,santa claus fleet,santa-claus-fleet,84ca485e-58cd-4ad7-b523-2548d61e979a,{buyer}
+Schoenig Land & Cattle LP,1,slug,Schoenig Land & Cattle LP,schoenig-land-cattle-lp,7335b09d-5198-4ad7-90bf-2befd419fc40,{buyer}
+select truck,6,slug,select truck,select-truck,a8d4c650-535c-4134-bebf-c09fc866f22c,{buyer}
+selig leasing company,21,slug,selig leasing company,selig-leasing-company,5cac04d5-7d46-4b04-a533-102830c380c2,{buyer}
+Service General HVAC LLC,6,exact,Service General HVAC LLC,service-general-hvac,3651f708-a27f-4c99-a336-682840da4f65,{buyer}
+Sisters Three LLC,2,slug,Sisters Three LLC,sisters-three-llc,16cf081f-5bd6-44e9-b44d-7815c0f7dacd,{buyer}
+Sky Moon Holdings Inc,2,none,,,,
+"Slice Solutions, Inc",4,slug,"Slice Solutions, Inc",slice-solutions-inc,2446f7c3-abe7-4290-b284-29429d3ab805,{buyer}
+slocal inc,1,slug,slocal inc,slocal-inc,fd81ceaa-1f1d-49dd-9cbe-54dd9eaa43e8,{buyer}
+smyle logistics,3,slug,smyle logistics,smyle-logistics,10829d91-7c28-4415-96c1-2a74f3a432ce,{buyer}
+"Spot On Delivery, Inc",7,slug,"Spot On Delivery, Inc",spot-on-delivery-inc,7d10d305-a868-4837-935e-e5c5599bb017,{buyer}
+Spreetail LLC,3,slug,Spreetail LLC,spreetail-llc,67c7f09b-e26c-4094-909e-b2584a355fa6,{buyer}
+STAR Trade Enterprise,2,slug,STAR Trade Enterprise,star-trade-enterprise,173c4b7d-183e-4c96-82b0-e32417cf1e26,{buyer}
+Stock Capital Holdings Inc.,2,exact,Stock Capital Holdings Inc.,stock-capital-holdings,8601845b-837e-47e6-bac5-dc2fdf933c35,{buyer}
+stowers machinery,3,slug,stowers machinery,stowers-machinery,dc7a6618-8feb-48ec-a99a-cca7faea7078,{buyer}
+Sukup Manufacturing,2,slug,Sukup Manufacturing,sukup-manufacturing,a189c36e-4ed5-43d4-a204-7112644761ce,{buyer}
+sunbelt rentals inc,111,slug,sunbelt rentals inc,sunbelt-rentals-inc,4a75fadf-ccec-4f76-8650-e441e11000fa,{buyer}
+sunstate,16,slug,sunstate,sunstate,874c8acc-a643-4494-9f99-21fd9ae8c25b,{buyer}
+ta operating,21,slug,ta operating,ta-operating,cf8c2535-9784-4801-8d5d-e84b6b10330a,{buyer}
+tec,1,slug,tec,tec,29c642af-d157-4065-9ec7-58cb2b44f7bd,{buyer}
+Techtron Environmental Solutions LLC,2,slug,Techtron Environmental Solutions LLC,techtron-environmental-solutions-llc,14dde435-a4ee-4a00-bce1-d7c2e003e079,{buyer}
+Terranova Logistics Inc,6,slug,Terranova Logistics Inc,terranova-logistics-inc,037294d7-e8f3-4484-9e62-93c43efc8a54,{buyer}
+the braun corporation,8487,slug,the braun corporation,the-braun-corporation,c3e33a87-d99e-4e50-be63-769a4929b510,{buyer}
+Time Manufacturing Company,47,slug,Time Manufacturing Company,time-manufacturing-company,fd199551-6fc2-4b92-9bb0-236fd01cc990,{equipment_manufacturer}
+tipton,2,slug,tipton,tipton,ecf2ccee-54e0-43c9-a80a-0915a50b0eaf,{buyer}
+tlc,35,slug,tlc,tlc,2137b61c-7a1e-4569-864a-c5f9089886c7,{buyer}
+TLM Power Suds,1,slug,TLM Power Suds,tlm-power-suds,446d8721-e262-4da4-88a7-c0af355a7f69,{buyer}
+TLS Energy Savers,4,slug,TLS Energy Savers,tls-energy-savers,0d7090ce-5a27-48b6-9107-6408f3211be7,{buyer}
+TORQ Coating LLC,7,slug,TORQ Coating LLC,torq-coating-llc,f819651f-56ce-4a4b-8c4b-0b45dc38c331,{buyer}
+"Total Package Delivery, LLC",3,slug,"Total Package Delivery, LLC",total-package-delivery-llc,5a774fac-5de5-4994-9f74-cf8c47873dcd,{buyer}
+Touchstone Compression LLC,1,slug,Touchstone Compression LLC,touchstone-compression-llc,73db17a4-8a39-4e88-9fa1-c6850409bd3c,{buyer}
+transport equipment,2,slug,transport equipment,transport-equipment,ffc8a314-3f42-4408-98ed-663e5ea5a98a,{buyer}
+truck max,148,slug,truck max,truck-max,58c7cbe9-5b75-4891-a8ee-480bbe5a4970,{buyer}
+truck source,2,slug,truck source,truck-source,fb98a069-658e-4f8e-bbf4-0da81b1a396a,{buyer}
+TW Noland Company LLC,5,slug,TW Noland Company LLC,tw-noland-company-llc,d0664fd6-893c-47ce-bb0b-4f9af715f380,{buyer}
+uhaul international,8893,slug,uhaul international,uhaul-international,88605f31-29fe-4820-ac0e-1bb3d6fa1423,{buyer}
+United Ag,5,slug,United Ag,united-ag,2463d879-d4a9-4c9d-bfce-01ce6779a1d7,{seller}
+united rentals inc,838,slug,united rentals inc,united-rentals-inc,83636092-1690-4f47-8b4a-ec8faf911b0f,{buyer}
+Urban Partner Logistics LLC,8,none,,,,
+versalift,39,slug,versalift,versalift,0cd8f04a-8076-4534-8a19-48620d65ca64,{buyer}
+Verve Carriers,5,slug,Verve Carriers,verve-carriers,050bb3b4-9e78-4b25-ba32-c5b064440a65,{buyer}
+Veterans AC & Foam LLC,3,slug,Veterans AC & Foam LLC,veterans-ac-foam-llc,2e9d74d2-ebfb-4a13-bba4-91c6bb4d69e3,{buyer}
+"VGM GOV BIZ, LLC",5,exact,"VGM Gov Biz, LLC",vgm-gov-biz,0f055e55-2974-46a6-82e2-6923cb75b5fc,{buyer}
+Viper Equipment LLC,3,exact,Viper Equipment LLC,viper-equipment,36de7c9d-049f-4903-bc04-9029972a5a53,{buyer}
+waldoch,11,slug,waldoch,waldoch,e76884c1-8da1-403d-969d-138eb70d8957,{buyer}
+WASHINGTON GENERATORS LLC,3,slug,WASHINGTON GENERATORS LLC,washington-generators-llc,4ddd36ba-c37b-440a-a47d-3ba298aa4d97,{buyer}
+waters,44,slug,waters,waters,1b71c296-aa45-4cfa-94a7-030612563ab3,{buyer}
+Watts Plumbing,1,slug,Watts Plumbing,watts-plumbing,07e239c6-3bfb-41f7-a365-0ba3f44a42b9,{buyer}
+We Care Insurance,10,none,,,,
+White Bear Lake Area Schools,1,slug,White Bear Lake Area Schools,white-bear-lake-area-schools,5be0d5f4-7512-4478-8a2d-a48c3cd053ec,{buyer}
+winnebago industries,1,slug,winnebago industries,winnebago-industries,7004e84a-88dd-4548-8084-1cea42caf4c2,{buyer}
+worldwide equipment sales,319,slug,worldwide equipment sales,worldwide-equipment-sales,339c9bfa-1a0f-45eb-8dc7-3ea7da53881c,{buyer}
+wrecker warehouse of Texas,51,slug,wrecker warehouse of Texas,wrecker-warehouse-of-texas,9ce9ffd6-9897-4710-aff5-bdd05e247bcd,{buyer}
+xcmnv llc,88,slug,xcmnv llc,xcmnv-llc,31c3b321-2e24-4fbf-b2d8-edc8b2d6f200,{buyer}
+xo den llc,173,slug,xo den llc,xo-den-llc,a6c62530-98cb-4d84-b8c0-049890dc1ecd,{buyer}
+yama professional services llc,1,slug,yama professional services llc,yama-professional-services-llc,6aeab400-31e5-4e73-97ce-b66189f6c4d7,{buyer}
+yellowstone,65,slug,yellowstone,yellowstone,33051e5f-c2b9-42a4-9f69-92173a691b68,{buyer}
+zeefleet,11,slug,zeefleet,zeefleet,dfaea288-c914-49f8-b3af-49e9b811a71d,{buyer}
+zezgo,22,slug,zezgo,zezgo,15059f3e-97b4-4cb7-abbb-10ff436b4eb3,{buyer}

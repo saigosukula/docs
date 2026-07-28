@@ -1,0 +1,18 @@
+name,order_count,match,org_name,org_slug,org_id,org_types
+UTILIMASTER,10890,slug,UTILIMASTER,utilimaster,d2baa0fa-7774-4267-93fc-a312f38fbb70,{upfitter}
+CSP,1467,slug,CSP,csp,4b019748-9479-47f5-8aa3-4663e9812219,{upfitter}
+CURRY SUPPLY,312,slug,curry supply,curry-supply,3a033ca2-7569-47bc-9a09-95a263319e7c,"{buyer,upfitter}"
+KNAPHEIDE,187,slug,KNAPHEIDE,knapheide,56dd7307-6ec9-40f1-bd54-07d5c847ea83,"{upfitter,body_manufacturer,equipment_manufacturer}"
+VALEW TRUCK BODIES,120,slug,VALEW TRUCK BODIES,valew-truck-bodies,5ffec42b-a454-40a1-8438-60debd71a795,{upfitter}
+READING,116,slug,READING,reading,86a8a394-35e3-48ac-a965-90363f8f5152,{upfitter}
+LEDWELL,116,slug,LEDWELL,ledwell,f74b6632-9bae-4402-8c8d-6e6f219ba946,{upfitter}
+NATIONAL FLEET SERVICES,41,slug,NATIONAL FLEET SERVICES,national-fleet-services,7891630e-03f0-454c-84da-42dca9953e91,{upfitter}
+MORGAN,21,slug,MORGAN,morgan,32c450e6-192d-4507-96f3-4f8f93f6c1f4,{upfitter}
+STELLAR INDUSTRIES,19,slug,stellar industries,stellar-industries,2a70020c-1109-4c0a-96dc-31fd390ad1cd,"{buyer,upfitter}"
+HIWAY TRUCK EQUIP,19,slug,HIWAY TRUCK EQUIP,hiway-truck-equip,efbc90d0-da3f-4231-97df-03d9b35f2272,{upfitter}
+VERSALIFT EAST,18,slug,versalift east,versalift-east,8c31df70-98ec-4755-ac27-24f096698823,"{buyer,upfitter}"
+ORLANDO DODGE,10,slug,Orlando Dodge,orlando-dodge,47abcf17-cef4-4cce-ab78-42defab52a6a,{upfitter}
+SMART TRUCK EQUIPMENT,5,slug,SMART TRUCK EQUIPMENT,smart-truck-equipment,d7835afe-4172-4acb-8790-0d999bf1ce3c,{upfitter}
+GENERAL TRUCK BODY,4,slug,GENERAL TRUCK BODY,general-truck-body,015c7c70-7510-4215-a704-0b4a1ea66e5a,{upfitter}
+STELLAR TRUCK AND TRAILER,2,slug,stellar truck and trailer,stellar-truck-and-trailer,25c0b8af-8828-4423-a47f-5842cc2ec6ec,"{buyer,upfitter}"
+SUREFITTERS,1,slug,SUREFITTERS,surefitters,ea8c358e-f2eb-451d-aa7c-b4fb2b15164e,{upfitter}

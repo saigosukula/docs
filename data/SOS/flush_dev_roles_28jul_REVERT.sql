@@ -1,0 +1,7 @@
+-- REVERT: restore the 4 flushed roles in shaed-onboarding-service-28-jul-2026 (already soft-deleted originally)
+BEGIN;
+INSERT INTO role (id,name,org_id,role_type,description,is_active,created_at,updated_at,deleted_at,created_by,updated_by) VALUES ('a60f3da6-a27d-44a2-bfb4-9aa62efc2b38','finance',NULL,'org',NULL,'t','2026-03-23 18:28:21.262+00','2026-04-14 20:42:22.471+00','2026-04-14 20:42:22.471+00',NULL,'sai.gosukula@shaed.ai');
+INSERT INTO role (id,name,org_id,role_type,description,is_active,created_at,updated_at,deleted_at,created_by,updated_by) VALUES ('d1db8fa6-d7ca-444c-b5d5-d80e838268b3','finance_manager',NULL,'org',NULL,'t','2026-03-30 18:02:18.516+00','2026-04-14 20:42:16.062+00','2026-04-14 20:42:16.062+00',NULL,'sai.gosukula@shaed.ai');
+INSERT INTO role (id,name,org_id,role_type,description,is_active,created_at,updated_at,deleted_at,created_by,updated_by) VALUES ('0c2cbeb0-0d6f-4024-bab7-1fd0f0a63d82','location_admin',NULL,'resource',NULL,'t','2026-03-23 18:26:59.624+00','2026-04-14 20:42:28.705+00','2026-04-14 20:42:28.705+00',NULL,'sai.gosukula@shaed.ai');
+INSERT INTO role (id,name,org_id,role_type,description,is_active,created_at,updated_at,deleted_at,created_by,updated_by) VALUES ('a31a1546-7f4b-4195-941d-0bc2bc8c711b','viewer',NULL,'org',NULL,'t','2026-03-23 18:27:51.767+00','2026-04-14 20:42:10.9+00','2026-04-14 20:42:10.9+00',NULL,'sai.gosukula@shaed.ai');
+COMMIT;
