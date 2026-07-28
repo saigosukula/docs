@@ -1,0 +1,271 @@
+org_id,name,slug,types,connection_type,rel_id
+c510a03b-fe31-4d88-a2e6-1a4185010b94,Blue Tide Services,blue-tide-services,{buyer},seller_to_buyer,fd8648f5-b800-4e77-9a45-f7c969ca7066
+b092405d-64ef-472f-bf32-f50b4956904f,Cargo Fleet Co LLC,cargo-fleet,{buyer},seller_to_buyer,38325885-5801-4f12-b825-60c521ba835d
+67d1b480-8f0d-4001-9c6d-07af0b439fae,DDS Legacy Services Inc,dds-legacy-services,{buyer},seller_to_buyer,d4754759-8802-43bc-b93e-19efa4feaeee
+1f96446d-7d12-446e-a139-b71808fbb6c9,Just In Time Plumbing,just-in-time-plumbing,{buyer},seller_to_buyer,c11d80ef-13db-44fd-b897-971100b6ad0e
+89cce3bf-142a-4d0a-ac16-2d7309527bf9,Nomadic Enterprise,nomadic-enterprise,{buyer},seller_to_buyer,1eb469fa-321c-4071-b718-0b37168fcda6
+454721f5-3b75-4c0d-af2e-fe708682cb13,Sky Moon Holdings Inc,sky-moon-holdings,{buyer},seller_to_buyer,2caa44f0-43ca-4662-a843-da98f61fbcd3
+9d725d49-b3f9-48ae-bf03-538587291507,Urban Partner Logistics LLC,urban-partner-logistics,{buyer},seller_to_buyer,a658c953-684c-4510-9125-787edebd5eed
+59901858-c362-4e03-884e-b1dce3177c71,We Care Insurance,we-care-insurance,{buyer},seller_to_buyer,bb9b057b-ae6d-4fec-af70-d8cdd4c52263
+c3be0bf3-8c4c-4985-85b3-cdeb6a8645e9,3mp enterprise,3mp-enterprise,{buyer},seller_to_buyer,e0447b7f-8c8e-4bff-80d8-42031a57e040
+52e8e9d3-7e8e-4df0-a875-1a11033334b7,702 Logistics LLC,702-logistics-llc,{buyer},seller_to_buyer,1904bd06-a6fc-4777-bd15-1316b0681a6c
+7fbad412-d008-49bf-ba82-22ba050b0958,adkins trucks equipment co,adkins-trucks-equipment-co,{buyer},seller_to_buyer,c5f4658a-4bce-4ed8-b31f-32002d46a9bd
+63f886dc-1767-4dba-9bd4-2e1fadd65f75,applied graphix solutions llc,applied-graphix-solutions-llc,{buyer},seller_to_buyer,2c8226f3-7816-467c-8f63-10f8d5fc6eed
+bc21e488-be76-4d63-b0df-eff2bbb4b0df,tec,tec,{buyer},seller_to_buyer,c89bd76f-beac-426e-b73c-6a13be8bad5f
+4b81c4ce-4eaa-46ed-8827-14595e79ab24,tipton,tipton,{buyer},seller_to_buyer,1e0524bb-6d86-4bb8-b1e9-355331c04d07
+7618683f-052c-4aa7-8e1a-66ffb4274044,tlc,tlc,{buyer},seller_to_buyer,08540795-61a2-4e56-9128-bd1cff9d475f
+7df401ef-600e-44de-96d8-54b6a72a5bfa,"Total Package Delivery, LLC",total-package-delivery-llc,{buyer},seller_to_buyer,be22639b-19cb-4e8f-a489-41a0175f26ae
+b23f0c5a-fd78-4311-997a-117615a9b819,transport equipment,transport-equipment,{buyer},seller_to_buyer,7af4c8f1-6e8e-4bcc-927b-5b9f68ee1439
+043927f8-cf8d-4f4c-be9c-68c530d5b446,TW Noland Company LLC,tw-noland-company-llc,{buyer},seller_to_buyer,51adb4ab-2162-417b-a874-ccfd7a29f1b3
+e39f3ce5-2a36-4d70-90b7-170dac18e409,abm equipment,abm-equipment,{buyer},seller_to_buyer,85eeb294-c057-4b35-9290-2b40a4fec096
+e2c4cd8a-a605-4d11-8e64-ae8f3338addb,Ace Logistics & Transport LLC,ace-logistics-transport-llc,{buyer},seller_to_buyer,1e0c1e5d-d03e-41d2-8303-3ebdff5c364b
+502ffba7-2a84-490d-8ed5-0d50225bed79,all american ford,all-american-ford,{buyer},seller_to_buyer,de4f7bf3-5046-4f48-8a68-becc697d6a02
+13758e5b-982d-404d-b0fb-fbc2f384eb69,All Four LLC,all-four-llc,{buyer},seller_to_buyer,bbd629c8-eb10-4014-bbb6-e64db56cd58d
+04dbe05d-dce0-42c7-b2f5-00654a933476,ampm,ampm,{buyer},seller_to_buyer,2531a877-faa9-4fcd-a00e-7ce6153c756d
+b7512646-4903-4ac3-8ce0-e4dd4c7352d3,Aspen Equipment Co,aspen-equipment-co,{buyer},seller_to_buyer,178892ee-8bd0-4f45-87b5-a9a42347c5f8
+0546acfe-6d3c-46d1-8290-bebd1cab20be,bc group,bc-group,{buyer},seller_to_buyer,438fc5d0-a413-4a9b-8e0f-adb09edc0d2b
+84a92f05-23ff-483d-92bd-cd813d61bb1e,uhaul international,uhaul-international,{buyer},seller_to_buyer,52b176d8-b88f-41b9-84d5-f390b68db893
+ea971d17-8b2a-4039-bd2f-c04ab7568a88,Verve Carriers,verve-carriers,{buyer},seller_to_buyer,a5f2cca5-e43f-4958-8cbc-bba67c9c663e
+8dcd593a-56e8-4026-947b-95770e38e601,waters,waters,{buyer},seller_to_buyer,69a0d34f-9eee-4503-9392-fb9a4dc65b3e
+feecbd86-096a-4dd1-aaf2-4cc22ee6069d,Watts Plumbing,watts-plumbing,{buyer},seller_to_buyer,5475d4d5-67ad-4ce8-b612-0f540ad46447
+3108591e-2f34-493f-a206-9b0467c17f99,wrecker warehouse of Texas,wrecker-warehouse-of-texas,{buyer},seller_to_buyer,017f8e76-1742-47e5-93ed-88a22a0bdcab
+4de6bda6-5619-4e84-a7da-5b1ab0985e7b,xo den llc,xo-den-llc,{buyer},seller_to_buyer,53412384-82d7-4fd4-98c0-f20e78fcb50e
+35881ef7-9bfa-4d28-8203-0894062aa846,atlanta wrecker,atlanta-wrecker,{buyer},seller_to_buyer,3c2fe77c-f827-4d34-9a7e-b3215352bb47
+f540769b-79e8-4480-85fd-f73a23978aa6,yama professional services llc,yama-professional-services-llc,{buyer},seller_to_buyer,b5233908-4640-407d-b10a-7ca54b5089e1
+9d980f08-8dae-45c0-97d6-38bd10bc349c,yellowstone,yellowstone,{buyer},seller_to_buyer,07b50b1b-5361-4e75-9ec6-6ad5fa0552c1
+814a28f8-5163-476e-8914-d1e5c2471db4,zezgo,zezgo,{buyer},seller_to_buyer,9d1c1a4d-3d0e-467f-b1fa-f15798fc6f8f
+e0aecec8-b26e-47d7-bfa5-e3ebc7a12514,beltway,beltway,{buyer},seller_to_buyer,22b56b17-1a2b-4591-8ce7-02a7de409348
+ff769769-97ab-43fd-8b8c-38f113fc8793,Bethco Solutions Incorporated,bethco-solutions-incorporated,{buyer},seller_to_buyer,4ec18866-a93b-43f8-a822-74cc592e4f84
+39c084b6-905c-4da8-89cf-b382b77812e5,Blazer logistics,blazer-logistics,{buyer},seller_to_buyer,003c6d94-54b6-4242-a50e-1236a8d97412
+81824ccf-517c-4fc4-bb28-14d3c230af27,Boyer & Pentek Inc,boyer-pentek-inc,{buyer},seller_to_buyer,48354761-a470-49eb-9bb0-253687615d70
+3ce59146-bd68-4ae5-8557-278821a954b4,Bright Futures Overstock LLC,bright-futures-overstock-llc,{buyer},seller_to_buyer,98abba54-e53f-4534-8292-895e497a890e
+f247cf68-2c99-45f3-baf6-b57f1a2e17ab,TLS Energy Savers,tls-energy-savers,{buyer},seller_to_buyer,62874688-0afd-4f8d-979a-48d06e11bd0a
+5b148a37-0954-4a6c-97e8-a4ed842fad64,"Blackridge Home Services Group, LLC",blackridge-home-services-group-llc,{buyer},seller_to_buyer,949b9fa2-36b6-40fe-983c-727dabf59f02
+709f9a79-1449-4cf3-b65c-88f839f05253,betterway group,betterway-group,{buyer},seller_to_buyer,cb54150e-c9c0-46e1-bb87-18fbd43a59ca
+4a309285-2700-4328-8b2d-319862bb871c,Big Red Logistics LLC,big-red-logistics-llc,{buyer},seller_to_buyer,98f95fe1-8e50-48c2-9fba-c756871a90ff
+ccf5b1df-274b-46ee-9fd2-aa74bbf18282,Bmac Hvac Inc,bmac-hvac-inc,{buyer},seller_to_buyer,4af96135-5770-43ef-abbb-4ef98acdd934
+4a29ac6c-0404-4485-96e4-3227ae186a3b,btdt,btdt,{buyer},seller_to_buyer,e6146df5-a839-4985-9b6a-2126e05a184b
+bddfaaf4-ed24-41b0-854e-8a196b5426d5,carco,carco,{buyer},seller_to_buyer,802c75f4-7f97-434e-8183-a01666ec5774
+9a4b2407-14b5-4b69-a629-ce75294c6dc6,Career and Recovery Resources Inc,career-and-recovery-resources-inc,{buyer},seller_to_buyer,56219c65-dbc7-4490-8254-461d1f039c3b
+f1b9569a-391d-4cbb-bd6f-70233ad637cc,cit trucks,cit-trucks,{buyer},seller_to_buyer,aefb87c1-8a26-4046-8c06-15444f43a4a6
+6a440372-a4a4-4e34-933d-b7720cd09dfb,colony tire,colony-tire,{buyer},seller_to_buyer,266f514a-c6a9-4460-88af-a67dec66f4dc
+f1b5c000-e6e7-4354-88e4-fd7cb2d339f7,Connelly Water Conditioning Of Sioux Falls Inc,connelly-water-conditioning-of-sioux-falls-inc,{buyer},seller_to_buyer,808288f6-4c82-4c79-9e5f-af2b26ef63f0
+14211ede-b331-45f8-8fc4-4011653fe6fe,corpusa tour LLC,corpusa-tour-llc,{buyer},seller_to_buyer,68613986-5677-48fe-8acb-d8900b55fb09
+43c7c468-c34c-44ae-bdb6-796b97fec8eb,Janet Stribling,janet-stribling,{buyer},seller_to_buyer,787ab246-9365-4da7-a958-08ba9b2d00d7
+919d17eb-7bf3-4730-b2e5-c6b3affa26f0,American Reliance Industries,american-reliance-industries,{buyer},seller_to_buyer,b346b9f8-ec59-48ba-b2fc-1dbaa282e496
+dca70e4d-41a8-412d-bd41-872cf422d8df,city of mason city,city-of-mason-city,{buyer},seller_to_buyer,d12fe52d-ba22-481c-88ea-8068e54d47d7
+6276df8b-26b3-4a80-b213-8077ba08c0f8,enterprise fleet management,enterprise-fleet-management,{buyer},seller_to_buyer,717726ca-a881-49c8-87c9-09fe9878a28d
+2188d4fe-67cf-4547-aaf7-aedda2ae2cc7,CBJB Team LLC,cbjb-team-llc,{buyer},seller_to_buyer,d4ee6dc1-4521-4773-a527-14dd1afd842b
+bed76bc2-af98-4a89-ba6e-e0d8948f3510,Beebe Drain & Sewer Co,beebe-drain-sewer-co,{buyer},seller_to_buyer,71a3fd1a-81f7-4050-aee8-05470abcc742
+26cd00dd-e5de-49b2-99e5-b6e38b3e0b42,crawford,crawford,{buyer},seller_to_buyer,35784521-bce9-41f1-9642-ccc602929976
+4f3d9003-45b0-483f-81d0-65713cb247f9,Daffodil Plumbing,daffodil-plumbing,{buyer},seller_to_buyer,7f3c8806-3c90-4806-8a64-9a313a3a1cb7
+191ef5ca-8b7b-4c87-bcc0-209210de8c2c,"donaldson company, inc",donaldson-company-inc,{buyer},seller_to_buyer,3b218e51-1a69-4884-9da3-041d578a7713
+770d965d-b5b2-4e8f-b6f2-c0153da59943,eastern wrecker,eastern-wrecker,{buyer},seller_to_buyer,74c113d1-ba83-4f72-b485-eefa96f8d8a8
+fb69f1af-bc54-4712-83d0-5c507e39f18d,Euro Ti Inc,euro-ti-inc,{buyer},seller_to_buyer,02c05c01-b3f0-4243-af1e-804d31a33383
+c7c73415-9451-414e-a27c-eb2e689c4848,ezk liquidators,ezk-liquidators,{buyer},seller_to_buyer,3216e8a5-b196-429b-b539-3f8eca8ef09d
+fab25f18-6988-45ae-8d24-8cd5b8561021,Feed My Sheep,feed-my-sheep,{buyer},seller_to_buyer,befcf4aa-7538-4b10-ad0c-d2126181024d
+d753c22f-6bac-47a0-b8ea-22b82f1ed248,freeland ram,freeland-ram,{buyer},seller_to_buyer,7a61b8f4-906b-4e1b-ae98-5ccb53aa5c64
+d2a29181-c11b-4aa8-a3e7-f07e5059ffe7,Techtron Environmental Solutions LLC,techtron-environmental-solutions-llc,{buyer},seller_to_buyer,cdd7f25e-c992-417c-9483-537bf4335ee0
+d3cbaaff-ecfd-478a-b76c-26edb080c2ed,James Lease,james-lease,{buyer},seller_to_buyer,1d3d2772-88bc-4fa2-bcc4-436e16ee58bd
+9e2613e8-5291-499b-97fa-4b5f7ae3c62e,danzi,danzi,{buyer},seller_to_buyer,88393ac3-40e7-4159-b109-7e3b306697cb
+f6056d04-ab73-448a-9566-9f6c6d0ba776,Darts Delivery Services LLC,darts-delivery-services-llc,{buyer},seller_to_buyer,182eb2fc-9585-4950-988b-936976dae288
+c1a300cc-2cc1-49bd-9be6-8b68a2d86806,DB Concrete,db-concrete,{buyer},seller_to_buyer,99b9f3e2-d58d-4576-9933-c7f9658bd452
+d5cbe29d-9edb-4a81-8448-fd6954bfd856,db redux investor llc,db-redux-investor-llc,{buyer},seller_to_buyer,b1de3eec-d625-49d6-87c0-b51026b1e6da
+d92cc8b9-62fc-4783-b31d-66916f3abf9a,Door Desk Deliveries LLC,door-desk-deliveries-llc,{buyer},seller_to_buyer,606e8b64-a741-46a4-bbf4-8671c7b6295f
+ce123945-70ea-4da7-a291-eb337def903b,dw investments,dw-investments,{buyer},seller_to_buyer,5b4bbe2a-c8d3-4c25-87f8-8d2723a49b61
+662b55e7-7e4d-422f-8c09-415def24ee5f,East Coast Truck & Trailer,east-coast-truck-trailer,{buyer},seller_to_buyer,dbbedb60-0f98-40fe-bd7b-7019cc97c6ce
+e0436da2-d48c-4f8e-ac6e-138d7a4afcc8,Edelman Plumbing Services LLC,edelman-plumbing-services-llc,{buyer},seller_to_buyer,8910982b-0a59-42cc-8ba2-bada5ca65272
+6897da52-1711-4018-b4e4-73d4fd1db03a,Empower Mobility,empower-mobility,{buyer},seller_to_buyer,8f87b473-1593-4b25-ab11-4f6b497b4a1e
+a2b1a60a-5bec-41fe-ab52-582735616bd7,eti,eti,{buyer},seller_to_buyer,6ad79e63-e02f-4c39-9263-66fc0853e055
+172b16df-67a9-4ed7-8093-b85f896df725,fenton mobility products inc,fenton-mobility-products-inc,{buyer},seller_to_buyer,60d733eb-7899-4d9d-9420-67e1ec0788e3
+0a9d9223-12c2-4b96-99bf-8e0d2b8d7bd3,ff acquisition group,ff-acquisition-group,{buyer},seller_to_buyer,713b3bca-c57b-46f0-a130-533446eec95a
+e0bdfc82-c346-420c-bb3f-9a225a9f7451,Force 10 Logistics LLC,force-10-logistics-llc,{buyer},seller_to_buyer,ac4d5293-03f3-4f90-bea2-54ec118a6cdf
+d260f67a-baef-434a-b670-ec634da8bac5,Freedom Logistics Inc,freedom-logistics-inc,{buyer},seller_to_buyer,29075201-e7ab-48b8-bdf1-b52de1fb01d3
+9bedd3f4-6bbc-4f21-856b-0c25f8623b0d,"Frontrunner Bus Group, Inc.",frontrunner-bus-group-inc,{buyer},seller_to_buyer,f6581f1c-680c-4c6f-aa46-4a08d69d4e85
+9a0d9567-ea3f-402a-ae85-7a6145bd8b13,Veterans AC & Foam LLC,veterans-ac-foam-llc,{buyer},seller_to_buyer,e14aed6d-d09a-4115-b441-23b84388d6dd
+00096d94-acca-4f86-ab28-86c87f586c57,Customer First Logistics LLC,customer-first-logistics-llc,{buyer},seller_to_buyer,d56edb84-db30-4c93-b09e-02267e104b75
+01df531b-e438-4e83-9750-25c87d99a085,holman,holman,{buyer},seller_to_buyer,c47e4738-9cfe-4405-89f9-65ad37e45b1b
+688f67d7-168d-4adb-868d-6317cfad7674,fitzgerald,fitzgerald,{buyer},seller_to_buyer,1136fb5d-2e10-4ba9-acee-2e123aff5072
+ce5a5aa3-e8f6-4074-89ca-6e23ed960c1b,"Fortuna Versus, Inc",fortuna-versus-inc,{buyer},seller_to_buyer,d741591c-2d73-4ee9-99ad-70579c220b29
+85989811-6afc-4f4a-a6a7-036d62626f40,Frontline Solutions Group,frontline-solutions-group,{buyer},seller_to_buyer,036beb97-b4d7-4e02-b31a-3e69cb0ed636
+ee0d333c-49b5-4f76-980c-c2f8092e11b9,Grabill Plumbing,grabill-plumbing,{buyer},seller_to_buyer,21f232a9-4dca-4774-8330-e02f7ee30ec8
+042a008b-878b-4f52-92b1-0f9ddb3267d7,grand design,grand-design,{buyer},seller_to_buyer,05d35fb3-85b9-485d-ae8d-66d241b8cf7a
+e9c85e9f-8adc-48fc-9314-80984a315c15,green wave llc,green-wave-llc,{buyer},seller_to_buyer,32427cb2-df6c-4863-a6e2-376de7bf912a
+6cdb5cf3-ee86-423d-8866-5a8cba1fc7b2,Happy Delivery,happy-delivery,{buyer},seller_to_buyer,c8a79cb1-ec3b-4a3a-9cbb-e6a1a948a6a6
+938e81eb-7a97-4f40-b2d3-d61a1da1527d,harrison diesel solutions,harrison-diesel-solutions,{buyer},seller_to_buyer,4e6414de-29ba-45cd-8cb3-dfe466b30f67
+bec455de-2373-4bd6-84d9-59b60b078bca,haugland,haugland,{buyer},seller_to_buyer,b0be2c04-476d-4f3e-ac1d-d1f88cd4bdf8
+7c63ec3d-fc97-4e08-9579-77c8b0f191d7,H&H Capital Management LLC,h-h-capital-management-llc,{buyer},seller_to_buyer,c44102e6-abf0-410b-a027-3e7ff18f8576
+148b63bd-0d47-45ca-9d5e-51ba4ab0212d,High Distinction Logistics LLC,high-distinction-logistics-llc,{buyer},seller_to_buyer,6cb4a808-ee7b-4494-9cfc-df004d52dacf
+29816f17-72d5-433c-a75d-b4a6ce6906d3,hoover's hatchery,hoover-s-hatchery,{buyer},seller_to_buyer,8eebb5f8-aff2-47f4-b23b-89c2cce57c55
+32d239f5-1511-44e2-b343-f8ad56488041,Hp Partners Inc,hp-partners-inc,{buyer},seller_to_buyer,b164a71a-3c77-4a7e-ae17-9c61b0ea4bde
+59fee844-e2cc-42fd-a12d-30d263873390,hub mobility group,hub-mobility-group,{buyer},seller_to_buyer,b070a15d-09bd-4622-844f-5b791a8a21df
+2ea7f933-c9ac-4921-9a04-0164e5efc78e,IBR Logistics LLC,ibr-logistics-llc,{buyer},seller_to_buyer,327ce0e6-3eca-44df-8850-bd44fe390cbc
+6bb15a6d-0c1d-4298-a18b-d2724a106ee8,IM Fleet LTD,im-fleet-ltd,{buyer},seller_to_buyer,d34c99ca-5164-4812-ac09-56c06ec5d04c
+e5d492fb-081e-4e3b-9a9f-ceaec8e56765,Innovative Deliveries,innovative-deliveries,{buyer},seller_to_buyer,25f1673e-0b8e-4f9f-a214-6e7b440de778
+4cf03aa5-9611-4761-8ef1-e3f802f509e6,jerrdan,jerrdan,{buyer},seller_to_buyer,a0715f1a-907c-4cda-b717-002e66a43bc1
+1e84c87b-8327-4469-97ae-713a2fd3f109,Kessler Transport LLC,kessler-transport-llc,{buyer},seller_to_buyer,75709e4c-dd3d-4e64-832e-25a42e9fb890
+09349a71-d050-47ac-90f6-68c38cccf6c2,kingbee vans,kingbee-vans,{buyer},seller_to_buyer,b12e2441-f608-49af-b2ce-37949913b55c
+40543b76-d23a-46d1-bf2b-44634ea2007b,lawncrafters llc,lawncrafters-llc,{buyer},seller_to_buyer,ce998d19-1107-4575-8af8-bbe158ac47c7
+70bf7829-c31c-43b6-a979-bac6a7ecda44,Gate Pass,gate-pass,{buyer},seller_to_buyer,d4c6f37f-d068-4728-b000-ff73f31c518f
+09b14bf5-6c97-49c9-b7ee-831b220637f0,Gateway Opco Inc,gateway-opco-inc,{buyer},seller_to_buyer,d133e934-4000-4a89-a6c5-97be165e8e6c
+928d0e94-f803-4087-a6ad-31dafd8548c4,Handyman OKC LLC,handyman-okc-llc,{buyer},seller_to_buyer,4e73c30c-f9db-42fc-be48-62cf6f711845
+18f91061-6ea4-4cdf-b5c7-bd46fa619578,hawkeye wreckers,hawkeye-wreckers,{buyer},seller_to_buyer,70d201ff-a11b-412e-bf47-7bf2bcce66d9
+05d5cf17-a79c-4116-873c-3e24fc0a11ba,healthy water,healthy-water,{buyer},seller_to_buyer,537b3ff4-b884-4da5-bc74-675e261d8a64
+533c80ea-74a7-48f3-aaba-ad0ee09e8db0,hoglund bus,hoglund-bus,{buyer},seller_to_buyer,f0c4469f-18aa-40b3-84e4-bbe7f1252ec0
+eda1aa01-8cb2-44b2-92f9-c9fb3f01297f,iowa lake regional water,iowa-lake-regional-water,{buyer},seller_to_buyer,e24ccd47-4972-46d8-85ca-0dfb7dee21de
+e799fcd8-94e9-4b53-a806-c03828466ba0,ipan logistics,ipan-logistics,{buyer},seller_to_buyer,8e2d6674-3ac1-421b-976d-c902939872e1
+20b02fae-ddaf-41a5-bd39-e600f4727786,Judge Delivery Partners LLC,judge-delivery-partners-llc,{buyer},seller_to_buyer,48cf67c0-dcb2-44ab-9b88-48ec6ffc1816
+14ff6966-fb11-42fb-ba2a-b3da83b3f812,A1 Air Conditioning & Heating LLC,a1-air-conditioning-heating-llc,{buyer},seller_to_buyer,82cdbcf9-bd3c-43d6-b886-05934aaee8be
+2df70e8c-f38b-49b3-8f82-0102db0486db,Finno Minnow Dobis Aromis LLC,finno-minnow-dobis-aromis-llc,{buyer},seller_to_buyer,2fe2f6b5-8ef6-422b-9309-39977f7d4544
+5d375a76-4b6d-435b-a3fc-7b7a246a61b2,LBM Last Mile Logistics LLC,lbm-last-mile-logistics-llc,{buyer},seller_to_buyer,67b4f715-aa55-4136-8cdd-14a73bc665e9
+2d9c7410-bed8-44bd-b1e5-1dac5359c3c4,Reyes HVAC Solutions LLC,reyes-hvac-solutions-llc,{buyer},seller_to_buyer,3e26f894-bda7-4686-86b4-3766b2e1b95f
+742077a6-6c59-4760-80b8-fdc741b9373b,Logan Family Holdings,logan-family-holdings,{buyer},seller_to_buyer,ceb7e2a6-82ee-4918-a5e5-68ff4b4dd003
+a76ce044-dcef-406c-b8b2-6b801c10b377,LTW Logistics Llc,ltw-logistics-llc,{buyer},seller_to_buyer,0293a0c1-ca13-4304-ae8f-fb928545285f
+52ecb769-5a02-40d1-8ede-cfac307ca020,Marigold Pest Services,marigold-pest-services,{buyer},seller_to_buyer,b29e74fc-27eb-465a-87ed-ebc4593ba2d7
+4c5b0fa4-7150-48e9-81b4-7b9601484ad6,matthews motors,matthews-motors,{buyer},seller_to_buyer,6891e0f7-eb2e-4701-b33d-21a6b8c00452
+39fc1394-0a96-4b4b-a76f-23373c50f16a,"michlig ag solutions, inc",michlig-ag-solutions-inc,{buyer},seller_to_buyer,dddc8b69-f8bb-4032-b61e-b552ab886465
+1eff1424-2673-4b3f-8ab0-9a1b1f2256af,model 1,model-1,{buyer},seller_to_buyer,9b92f9ff-f083-47e5-8167-dd4b12386e10
+6b231758-217c-45c3-ab34-bdd32012c624,murphy tractor and equipment co inc,murphy-tractor-and-equipment-co-inc,{buyer},seller_to_buyer,cb1801f5-7b6a-48f3-b36d-6374fed5a821
+e28adfab-ac1f-4d28-b870-6d9edc219479,nichols fleet,nichols-fleet,{buyer},seller_to_buyer,49564f2c-ac68-4987-b5d0-800c2edfaed6
+9a3b410d-7955-4a07-80d2-d6887ad950b3,midco,midco,{buyer},seller_to_buyer,baf9fee8-4633-4269-b975-2ee34096304b
+fac7023e-5813-4dd4-8242-b2f15a00159e,Midwest Fence & Gate Company,midwest-fence-gate-company,{buyer},seller_to_buyer,bd1004c9-d4a5-4684-9881-7e6a5031f415
+dd007a5f-cee7-4440-a079-946ca432f057,Miles Raleigh LLC,miles-raleigh-llc,{buyer},seller_to_buyer,9f03ed77-5c25-429a-b1b2-49d84e1f322a
+30befedd-6f2f-4c95-8e10-9c278d11b3f2,mr michaels,mr-michaels,{buyer},seller_to_buyer,8395a506-c7c0-4c67-b6f2-fb6e6439b60d
+3addfdbd-cad5-40e0-9b93-57674fc80690,national delivery services association llc,national-delivery-services-association-llc,{buyer},seller_to_buyer,d6ddf14b-bd49-483e-be94-52226889d25e
+9217057f-970d-4749-8d3e-586b6787e467,national van builder,national-van-builder,{buyer},seller_to_buyer,6aa393ee-4b73-4da0-b607-f42bba74012e
+0b3e4cfc-8a6f-4784-8f17-9a18273ff09d,Nexair Home Services LLC,nexair-home-services-llc,{buyer},seller_to_buyer,056b3f5f-ef81-44ae-96e6-2472b199705f
+07c074de-759d-45be-9066-79329dc9d36a,NJ Plumbing Services Inc,nj-plumbing-services-inc,{buyer},seller_to_buyer,67bc4493-3176-4193-bd23-0d82d78492ea
+39e6ef99-dcd9-4902-9ea0-18870da0cc0f,"Oregon Roads, Inc",oregon-roads-inc,{buyer},seller_to_buyer,20e7e9b2-3685-4263-8d72-d0de6c17d622
+a82955d4-4001-4bac-bd9f-3d8fe09e41e0,Panther Packages,panther-packages,{buyer},seller_to_buyer,7caf22dd-1654-46c7-8682-8ddfb811b51e
+3ceadc91-37e6-4551-bdbe-1043911a1772,Passel Farms,passel-farms,{buyer},seller_to_buyer,bb4665e6-9c7d-4142-ad73-248c856aa654
+1ff43d81-400c-47bf-86d3-3fba0a758d43,performance construction and engineering,performance-construction-and-engineering,{buyer},seller_to_buyer,dcbcc001-9cbd-417e-a6cc-946324bf310c
+8f923b1d-661c-42be-b02f-0302c842c108,Service General HVAC LLC,service-general-hvac,{buyer},seller_to_buyer,4fb03936-344c-4754-bf46-d56cdfbe510d
+5c516efc-88a6-4e48-b7ed-c04b516ebe34,Cool Beans Heating & Air LLC,cool-beans-heating-air-llc,{buyer},seller_to_buyer,44d6fbaa-7f97-4434-9081-36c093a7d1ae
+3e84d5bf-0cc8-40ad-83bb-d4f982cf6724,"OM SHRI, LLC",om-shri-llc,{buyer},seller_to_buyer,02a821ae-d712-448d-a720-7ea467137a64
+4ccd089e-fb4d-4f17-97ff-55e7c3381cbb,on the move,on-the-move,{buyer},seller_to_buyer,32616abf-ffa5-46b0-879a-8eb305d4865e
+04881660-1b3e-41ff-89a0-f8a608a76800,On Time Logistics,on-time-logistics,{buyer},seller_to_buyer,6a9461af-de9f-4013-aa41-0d8c076d58a2
+7d645a42-648b-44cf-b65b-82175858028c,P1 Logistics LLC,p1-logistics-llc,{buyer},seller_to_buyer,69acef34-15c5-4ff7-b847-c4ee4c126aae
+cd7b3bd7-e8f5-4601-9953-5c0935f72032,Pella Companies,pella-companies,{buyer},seller_to_buyer,2f8f84f8-f3fc-4e42-8519-c193e81589d4
+37f69c4d-e870-41a1-8f02-be8da552ca72,Perrin Drilling,perrin-drilling,{buyer},seller_to_buyer,b778a2b3-12f6-4e72-8733-58ae41eafe3c
+d605ec60-d21c-4e76-b1c2-b3dbecc94038,Peterson Construction,peterson-construction,{buyer},seller_to_buyer,7e4016cf-1737-4eea-8bb4-02f42d2aa423
+835987ae-8347-4182-9433-520a86a80d15,Inner City Logistics,inner-city-logistics,{buyer},seller_to_buyer,a86b7f40-0f81-48d7-819f-102aa31518e3
+a062d30a-2aa8-4128-b792-ebbf71728270,Plagge Seeds LLC,plagge-seeds-llc,{buyer},seller_to_buyer,b25cdea5-6933-4d00-8626-82378d34cd77
+e3f34b33-7a43-4e4e-9116-7b6dbc373aa2,Podium Logistics LLC,podium-logistics-llc,{buyer},seller_to_buyer,03845487-f803-4feb-97ff-519190d0ac58
+3dc11f09-31ff-4d2a-8bfb-bba724fdea4d,Profit Effect Holding Company LLC dba Benjamin Franklin Plumbing,profit-effect-holding-company-llc-dba-benjamin-franklin-plumbing,{buyer},seller_to_buyer,23c62b2c-0a1c-40df-a28c-64b89e7a26a6
+c24c61e9-c0c6-4d23-bfa2-02e6300948fc,reith hauling llc,reith-hauling-llc,{buyer},seller_to_buyer,bb3f20b9-5ee4-43d4-9f98-bd2925051f88
+0427568c-0c18-4cdb-bc12-36d4017ee4f7,reno ryde,reno-ryde,{buyer},seller_to_buyer,ede91217-bba6-4579-ba7c-1b6472777bd6
+52b62489-1026-4676-b93c-a52ad046ce55,ryder,ryder,{buyer},seller_to_buyer,59a9e58d-6c2e-4c00-be52-68a3d8968571
+75a1a440-5c53-4ca7-8c0b-f1fb460ea342,Sabil & Sons,sabil-sons,{buyer},seller_to_buyer,59fc31f6-d8ba-45aa-82a1-0798fef54775
+94e04c04-d719-4e1c-a108-1ece00fc7e55,selig leasing company,selig-leasing-company,{buyer},seller_to_buyer,c75e7483-bae8-4794-bf10-9647eae8a760
+2a287b28-caab-4488-b5a9-23c31dcb3c42,Sisters Three LLC,sisters-three-llc,{buyer},seller_to_buyer,a6c8286f-1048-4d31-b4ae-07e43ddd55d9
+39623de3-f6e5-4ec7-ac7b-52c566d97c6e,slocal inc,slocal-inc,{buyer},seller_to_buyer,6506bc28-15b2-4b5d-8b6e-e24e38bc5c8b
+6b7d6ffe-eade-4cf9-83e5-358581ea431e,smyle logistics,smyle-logistics,{buyer},seller_to_buyer,3e608a12-f913-41d7-8dd2-97f516ff4e0d
+63525823-619e-473c-b4fb-bddc5fde0623,Sukup Manufacturing,sukup-manufacturing,{buyer},seller_to_buyer,61f18616-b2cd-49d4-93f7-0bfd566b2e7b
+e22598bf-f090-4bfd-aaff-efc7752534e7,piece of cake,piece-of-cake,{buyer},seller_to_buyer,48a9fcad-ab01-4c33-b0b5-e1a0facd8765
+69fa60f5-5fab-4778-a5a0-ab3b9beedfcc,Praught Farms,praught-farms,{buyer},seller_to_buyer,759b2c89-1f97-4d7e-a91f-22fddcd4cdd5
+a1cc04b5-6af1-4d87-8ee3-0d1ab4bac193,rava ranches inc,rava-ranches-inc,{buyer},seller_to_buyer,208a0253-a620-4eb4-bed7-10477feb20f5
+d484ab55-cddf-41a0-a3c4-a503b9165f28,Red Rabit,red-rabit,{buyer},seller_to_buyer,97c124eb-8818-4bcb-8f63-695e2fcb4315
+63da9949-189c-49f5-bfa8-39e79b5fc9c4,red's rental,red-s-rental,{buyer},seller_to_buyer,93ec0968-4460-4ab7-8562-0922779fc31b
+bfce98c2-f752-4bf9-b965-43956e948496,Reliant Electric LLC,reliant-electric-llc,{buyer},seller_to_buyer,bbc35ed0-b4c3-43bb-8106-ccce9f19fe4f
+f7a403a0-32ff-4253-86ec-7054aff87789,Patel Logistics Inc,patel-logistics,{buyer},seller_to_buyer,f87e2308-ddce-4fdb-917a-8b641759b751
+b77ff5a0-e002-4230-ae8e-c818eedd9bf1,Robinson Cornerstone Solutions LLC,robinson-cornerstone-solutions-llc,{buyer},seller_to_buyer,e020d57a-04be-4a0f-b390-e6a29c3a33eb
+bfe066b1-6d71-443f-ba0f-2451d75fea42,rocky mountain,rocky-mountain,{buyer},seller_to_buyer,302fd579-3b8d-4883-8be7-d26a6d195a94
+0f42ed04-84a2-436f-ad62-1e3099ae55a7,santa claus fleet,santa-claus-fleet,{buyer},seller_to_buyer,bc683325-2b89-46c9-9320-9c5ecb25defb
+2f20d7be-ed81-4c08-8451-a03d4d7a21f9,Schoenig Land & Cattle LP,schoenig-land-cattle-lp,{buyer},seller_to_buyer,8d6e9d17-ab25-46aa-9a5c-a9ff353e4cd7
+62523786-936b-4f94-b257-f4aa7201239e,select truck,select-truck,{buyer},seller_to_buyer,3e6c744f-a964-47e6-80c1-906eeae76fa7
+f58cf3a5-3861-4569-b87a-aa81c8bfcece,"Slice Solutions, Inc",slice-solutions-inc,{buyer},seller_to_buyer,e641ce91-59fe-4193-80c6-4bf27b297157
+6ac78879-0d62-4508-aedf-0c1add8e52df,"Spot On Delivery, Inc",spot-on-delivery-inc,{buyer},seller_to_buyer,ef7d1a3c-a9eb-48f3-99e7-bcf8a6e6068f
+3e8815ad-4107-4946-b9c7-cfed9ce794d3,sunbelt rentals inc,sunbelt-rentals-inc,{buyer},seller_to_buyer,3405a1b3-2253-4e7d-8854-eb9b4defeaa9
+2d1bcbeb-808c-4aac-9e92-dcd9c30eb524,sunstate,sunstate,{buyer},seller_to_buyer,98a2cbc7-90f6-4d19-8acc-c0206aede128
+d32b0f11-9f9e-462d-b20a-2b3e51320bb6,Dakota Fleet LLC,dakota-fleet-llc,{buyer},seller_to_buyer,39743230-f4d0-428b-8ed2-9eeb32671563
+60cbceb2-67ec-4e30-ae8e-38374f4799ef,Terranova Logistics Inc,terranova-logistics-inc,{buyer},seller_to_buyer,bc3c26eb-80a8-4746-9c6d-43c65e2f1977
+08c8c21d-2bd9-4b72-bc47-1c3c7bcd004a,TLM Power Suds,tlm-power-suds,{buyer},seller_to_buyer,98bd2bdb-9ffb-4bb3-8009-3d2ca68c5fd7
+6e7d9848-9e59-4ff4-920f-181921834af9,TORQ Coating LLC,torq-coating-llc,{buyer},seller_to_buyer,6d755e77-279f-4516-9f6e-5f478e7c01d0
+1aadcf91-5806-46c5-b83a-18c2602551fe,Touchstone Compression LLC,touchstone-compression-llc,{buyer},seller_to_buyer,0c1c7af1-7973-4698-bcbf-f960f878719f
+7839c402-ef00-4346-a9ee-2db5efdefa1a,truck max,truck-max,{buyer},seller_to_buyer,71888fdb-225a-42a0-bab9-9fc3fd66cc19
+6e6ce961-f32f-4579-bc0f-a2e8c6a06c06,truck source,truck-source,{buyer},seller_to_buyer,91773115-43e3-4908-b331-df9fd04b720a
+c56753d0-2840-44af-97ba-0432e69e69ca,united rentals inc,united-rentals-inc,{buyer},seller_to_buyer,f7a1c392-2c8c-4e2b-ab1c-b96a051cc408
+ebab52d6-aa3f-45c4-aba4-ee01cc16f0f0,waldoch,waldoch,{buyer},seller_to_buyer,f0c534d2-b1e6-4bc0-8271-eeae4b7e7e8d
+cf4c9cb0-f820-4eaa-9453-465702db5700,WASHINGTON GENERATORS LLC,washington-generators-llc,{buyer},seller_to_buyer,049f9582-acb3-468e-82f2-c7806f5d8f0f
+b9409dbc-3da4-4a3d-b77c-417a6ac9c173,winnebago industries,winnebago-industries,{buyer},seller_to_buyer,ab0f7bb1-3fde-47a9-82bf-4448fdce6fe5
+44a962ba-4d60-4e95-ad6b-d1c2037f973c,Viper Equipment LLC,viper-equipment,{buyer},seller_to_buyer,bd67486a-c251-4184-92f0-463183547d89
+8a2b4b63-5b60-44ef-8950-d04fabbeb07c,zeefleet,zeefleet,{buyer},seller_to_buyer,f44cec5c-334c-48d4-97b1-6ef722161305
+23d67198-4cc1-4ce1-847c-160c87748dc2,CSP,csp,{upfitter},seller_to_upfitter,cb29b47d-e79e-4f63-9fdb-af11120f5f29
+5f8a2e49-1d6e-4e75-9b56-bc14c2f5affc,GENERAL TRUCK BODY,general-truck-body,{upfitter},seller_to_upfitter,efd2f5ba-5bfd-4d29-895d-7be05ca6c652
+624df4de-cf3c-4022-a2de-960a6d5c766b,HIWAY TRUCK EQUIP,hiway-truck-equip,{upfitter},seller_to_upfitter,503861ef-8981-428a-885a-698185ca6380
+41bf3ff1-5163-4fbc-ba9b-47688cc8e240,MORGAN,morgan,{upfitter},seller_to_upfitter,9612da93-6ce6-487d-ad89-eb68a7cabc7a
+58243f34-67c8-4523-8c84-a8821d8638ae,NATIONAL FLEET SERVICES,national-fleet-services,{upfitter},seller_to_upfitter,999dfcf1-9c2d-4217-af49-9029717b0f43
+31c4f39d-8798-44ee-8faa-f8e3a7ed47f1,Orlando Dodge,orlando-dodge,{upfitter},seller_to_upfitter,db7adb0c-bd25-4de8-b0a5-3a86263289c8
+a2c4b669-23d5-4b8d-958d-b4301dce87ff,SMART TRUCK EQUIPMENT,smart-truck-equipment,{upfitter},seller_to_upfitter,94d251b7-a513-4c01-abb5-fb89e9ba3877
+ec4c6dd9-5caa-4362-abf7-3a85fb00ca73,SUREFITTERS,surefitters,{upfitter},seller_to_upfitter,36bff88f-c534-4b41-b5a1-9ec988b0f7af
+2a9d1a01-32d4-4784-847e-b3398a9e8041,VALEW TRUCK BODIES,valew-truck-bodies,{upfitter},seller_to_upfitter,1bae582d-bc7c-434c-89d4-e5e9917d2147
+8053d0fc-3d68-46d7-bcb6-d848ed672109,versalift east,versalift-east,"{buyer,upfitter}",seller_to_buyer,a2586840-f1ef-4856-b65f-52e7f08ef248
+9ac81e71-6a3f-4c2d-a756-4580fef0b065,KNAPHEIDE,knapheide,"{upfitter,body_manufacturer,equipment_manufacturer}",seller_to_upfitter,49f8b6f0-350d-48f6-ad43-dbd6a8175b4a
+7e5a8869-56c7-40bd-8fc6-24633f76dbda,READING,reading,"{upfitter,body_manufacturer,equipment_manufacturer}",seller_to_upfitter,6cef6a30-2476-4da2-ac0e-09ac524320a7
+d5686f58-b5c9-4f7a-ae2b-8b954ccf022a,stellar industries,stellar-industries,"{buyer,upfitter}",seller_to_buyer,fec622d2-dcaa-4218-8a1e-37b0a6043e21
+458741fc-0a36-40a1-bfd9-052e7ada7c7a,action car rental,action-car-rental,{buyer},seller_to_buyer,8f045feb-d154-48a9-9d0d-8fb60a2ad812
+566ac660-715b-4051-90c8-884eb57e240c,curry supply,curry-supply,"{buyer,upfitter}",seller_to_buyer,5ddeefb8-9023-4f8e-87a3-d34bd724232f
+b866938b-7a97-417e-a82b-6580c96e4aa8,custom truck one source,custom-truck-one-source,{buyer},seller_to_buyer,ea3827b7-864a-4bf6-a1a6-e290c167eb26
+8f880748-6ce0-4136-9caa-8345397a016e,desert cab,desert-cab,{buyer},seller_to_buyer,0ed0dd22-757b-4033-a434-f7f838b1b902
+225a9615-fc45-4353-91da-ea02445c488f,equipmentshare,equipmentshare,{buyer},seller_to_buyer,77bdc2ef-92ca-4aaf-b6d9-d62064832a10
+2d785ec3-240c-49bf-9d39-b4a62ccf79c3,lodi truck and equipment,lodi-truck-and-equipment,{buyer},seller_to_buyer,5c84bd7a-6427-4232-884b-1ea3e3cc7d80
+bccf482b-cc9b-45fe-a57f-ed12c6c7afa9,mobility works,mobility-works,"{buyer,upfitter}",seller_to_buyer,7645329d-625f-4c10-bed9-c32b72f1b1b6
+b37c6436-0ca5-443f-95d3-b9d866f02d84,nelson truck,nelson-truck,{buyer},seller_to_buyer,c7ec65b1-6328-4e23-848e-699e05472a08
+83aa556a-bd3d-48e9-b546-ccb17aa648e9,nussbaum equipment,nussbaum-equipment,{buyer},seller_to_buyer,961ded57-078d-459d-bbe2-10f58516fa48
+9eae161c-2802-4974-a0f6-b667d0f96216,ricks auto sales,ricks-auto-sales,{buyer},seller_to_buyer,8b6eadf1-a299-4f0e-8fae-682a623b0613
+4500f63e-839b-4617-a960-3c6a6d389ecc,ROAM RENTAL CAR,roam-rental-car,{buyer},seller_to_buyer,5e54c0c3-5dce-4c77-9402-96226ca2467f
+d5c4ef0d-f557-414a-8893-f83c5b1309ab,stellar truck and trailer,stellar-truck-and-trailer,"{buyer,upfitter}",seller_to_buyer,7d532d04-f2c2-49e6-9bab-a2d9a33b5dc7
+340586d2-1cde-498e-9fcc-1fc07234a5e9,stowers machinery,stowers-machinery,{buyer},seller_to_buyer,a1f9b662-33af-4b56-96ac-29a6c1443348
+0de02c96-f4b1-4d90-9627-35a882f24dc3,ta operating,ta-operating,{buyer},seller_to_buyer,7333506c-7309-4947-8f28-86304017b6f1
+14dbbb19-a43f-422a-8913-23daf90cd0e5,worldwide equipment sales,worldwide-equipment-sales,{buyer},seller_to_buyer,8237ab51-160a-4c5c-ae41-81893b55b369
+a3d7dee9-9c54-4bf9-97b9-48c14c65858f,the braun corporation,the-braun-corporation,{buyer},seller_to_buyer,d30e1764-2e7b-4c41-a83c-6ca50f58af09
+c3d0166c-746a-4ba1-a5c5-4a95c818fac4,fr conversions,fr-conversions,{buyer},seller_to_buyer,d1d80c25-e03a-4111-b0a0-dbea43d7d9f9
+04e55503-8ca9-41fc-aab9-57f803312bf5,LEDWELL,ledwell,{upfitter},seller_to_upfitter,bc95d28e-3cdb-42c5-a1cb-6882c99fa91c
+f6366954-f466-478a-9d52-0bd05a8e65d1,versalift,versalift,{buyer},seller_to_buyer,035405f6-ed7d-41a3-8300-56dacea2f7b7
+51f27056-b532-49ed-b728-d740b6d2ba6f,dave and matt vans,dave-and-matt-vans,{buyer},seller_to_buyer,d017747d-cf23-45fd-9b3a-2dd342961201
+15dec05d-0c09-4b0c-9a44-ad031688fd76,noovo,noovo,{buyer},seller_to_buyer,eb5cec0e-ea0c-49e4-a7f2-55998cb85015
+4c949c67-f7cd-4784-b9f2-13d2125cdc14,UTILIMASTER,utilimaster,{upfitter},seller_to_upfitter,fb7c425c-3a72-40d1-a39d-936029d1f84a
+2240f8c0-2aa4-4944-b772-d147949fb912,morgan olson,morgan-olson,{buyer},seller_to_buyer,df2948c2-284d-412e-bc48-9708b1640083
+2495d556-04ff-4ce2-9edc-afcb40ce3188,pearce services,pearce-services,{buyer},seller_to_buyer,895564a3-e1a2-4384-bc4a-1965472d3cb7
+b9e66e5f-2280-4715-9a0d-80664647d7ba,republic services,republic-services,{buyer},seller_to_buyer,7ea45ff6-8f5b-465d-a65b-347d9c785d1e
+7da942f1-ba1e-42bc-8fb7-13b4a8981fca,alliant energy,alliant-energy,{buyer},seller_to_buyer,14364403-c42e-4c73-8b7a-91300dea1404
+79a7d72b-ffdf-4b54-bf2e-944e3f8a4a9c,Intrepid Delivery,intrepid-delivery,{buyer},seller_to_buyer,60eee012-1645-471d-9e4d-b18b7ea8c8ae
+bf73c3dd-be2d-465e-b64b-dfa115b093ab,hendrick chrysler dodge jeep ram fiat of concord,hendrick-chrysler-dodge-jeep-ram-fiat-of-concord,{buyer},seller_to_buyer,a0b6ab68-816c-4e47-879b-21b076480357
+ade29069-dd78-4634-aaca-c95a60ed51f4,xcmnv llc,xcmnv-llc,{buyer},seller_to_buyer,f84809e4-46fb-45ed-8750-444d573f2e83
+a64e4756-0932-408a-9a62-594d5ce4b084,Spreetail LLC,spreetail-llc,{buyer},seller_to_buyer,8f7c78b6-7920-4b70-8be0-b4e97ae6d28e
+868d8189-2f77-4331-8a64-960702d39a64,clear lake boats,clear-lake-boats,{buyer},seller_to_buyer,5feacbce-f383-48f9-bfd5-b458054ce97f
+7053b42f-95b4-42fb-a0dd-5e9c6a029473,ritchie bros auctioneers,ritchie-bros-auctioneers,{buyer},seller_to_buyer,19983728-6cd6-44eb-8122-c6e279daa952
+61c4cb9c-c7c8-465b-a68d-9355178072b6,Time Manufacturing Company,time-manufacturing-company,{equipment_manufacturer},seller_to_equipment_manufacturer,06ba0f8b-7fb3-4b46-9aef-043f9f284926
+385f6679-c3c4-422f-8448-419150e45098,Lolo Rentals,lolo-rentals,{buyer},seller_to_buyer,efcec65e-9bcf-4d64-ab85-c4165b779def
+fe414baf-f586-40a2-b2d8-117d3357059d,A4 Holdings LLC,a4-holdings,{buyer},seller_to_buyer,83ec26f1-8cc6-4385-894f-7c2ba2934107
+056d5593-73c0-497e-b18f-9b59471af770,Black Crest Holdings LLC,black-crest-holdings,{buyer},seller_to_buyer,db4017e7-fff8-4d61-874a-8a0ab583f3c7
+bb13ebd8-ea9a-4248-b555-78dd76935e4f,Blues Air Services Inc,blues-air-services,{buyer},seller_to_buyer,e8fa5dc5-f774-4691-a089-b1ecb5a391a5
+9733c9b8-2cdb-464a-a931-42849f0dd62b,Double Arrow LLC,double-arrow,{buyer},seller_to_buyer,949c8c02-d5d0-423c-9dfb-5b4630116859
+ac612f3c-399b-4ea7-9e74-5e5de079a2bf,Emerald & Azalea Inc,emerald-azalea,{buyer},seller_to_buyer,71f74a76-2e12-4ad0-85b8-c3425e6acf3b
+6203184a-127d-41be-b50d-ed5be46ddf18,Faithful Service Company,faithful-service,{buyer},seller_to_buyer,b4d4cccf-e76d-4785-9479-e0efbd252a42
+c791cb50-b577-47b0-be8c-b8fd5821284e,Feller Fleet,feller-fleet,{buyer},seller_to_buyer,fc182d12-6346-4bdd-a306-87d771781638
+678dffdd-2429-4b7c-bca3-5809b39eb695,Glynn Companies LLC,glynn-companies,{buyer},seller_to_buyer,2fb6bd0d-1da9-485e-adc0-9e5363d7f2ca
+6cee9b69-54b5-4797-b0fc-13a4208e361b,Ironwood Property Services,ironwood-property-services,{buyer},seller_to_buyer,597e677e-6f20-48d0-ba0c-70a7ee230472
+32b5ec15-8b7f-468f-ad90-d7bb8629c5c1,Johnston Investments,johnston-investments,{buyer},seller_to_buyer,a45ffbb7-2c19-470d-8ca6-1a144c7d9a70
+52784f9a-694f-465c-aa27-5f2c938da094,STAR Trade Enterprise,star-trade-enterprise,{buyer},seller_to_buyer,8ae5754b-a06f-4d69-bbf1-ddcc35841e47
+5c434ee0-6436-424b-81f0-f80bf9569eaf,White Bear Lake Area Schools,white-bear-lake-area-schools,{buyer},seller_to_buyer,6ee902aa-a6c3-4571-84ed-8299524e3b6c
+fa930bf8-2560-4c94-8e1a-98bc0c939ede,Atlas Fleet Solutions,atlas-fleet-solutions,{buyer},seller_to_buyer,968867bf-b673-49b0-8a3c-8a8a56b83158
+790d34b3-4fab-4546-a51d-e51e18f71ef4,Casteel Plumbing LLC,casteel-plumbing,{buyer},seller_to_buyer,5de2d33b-5689-4941-8900-fba7c2846a8a
+0ca1ce7a-5620-4808-8848-94ae81868678,HiEq Logistics,hieq-logistics,{buyer},seller_to_buyer,63b4cce7-75df-437c-96fd-4d2d27ab5dcc
+bb54f2c0-6e71-47cd-a208-774456835076,Midsouth Elite Home Services,midsouth-elite-home-services,{buyer},seller_to_buyer,fe2af5b6-6789-4fbe-b443-959f89ea0b43
+d6491494-7a11-4a82-8c06-26e9151628b6,Phantom Fleet LLC,phantom-fleet,{buyer},seller_to_buyer,7165b9e2-790d-45e7-ace5-afc2be037be9
+16e99d35-a176-4ada-a466-35a6ffc3e006,Stock Capital Holdings Inc.,stock-capital-holdings,{buyer},seller_to_buyer,ea868738-7c5a-4882-b69c-3defb8d8eadf
+7b86dc3e-3583-4683-b7ea-2ce48663f238,"VGM Gov Biz, LLC",vgm-gov-biz,{buyer},seller_to_buyer,fb16ea46-4c1c-44e8-b4b5-e2c013e106e7
+ebfb0816-585d-45c5-89d2-959f2371a6c5,Islandwide Auto Sales LLC,islandwide-auto-sales,{seller},seller_to_buyer,eaa8a42f-7be4-4008-b0bd-5f303a5a5225
+0aed324e-4e7f-442b-b7df-a50b14cfb489,Price is Right Rental,price-is-right-rental,{buyer},seller_to_buyer,ea080755-1ae3-4a2b-a2a2-95b28c8f5692
+dd2ff4c8-d483-4cb2-b74c-20f48ee600c4,United Ag,united-ag,{seller},seller_to_buyer,e659669c-cca4-41df-b271-49454d915769
+36461077-3ddd-497b-a320-f452eaf872a7,EQ Ventures LLC,eq-ventures,{buyer},seller_to_buyer,1d7b42b7-4e71-4acc-8a48-7e2592dec8b4
+33c18d3d-ac58-4d11-bcfc-a2fb8d649118,Moosty Express LLC,moosty-express,{buyer},seller_to_buyer,65ad99da-8d01-4614-99e0-59f03eb7e026
+8053d0fc-3d68-46d7-bcb6-d848ed672109,versalift east,versalift-east,"{buyer,upfitter}",seller_to_upfitter,d0d3cb98-6d7e-4455-ba4a-5bac361845fe
+566ac660-715b-4051-90c8-884eb57e240c,curry supply,curry-supply,"{buyer,upfitter}",seller_to_upfitter,c37eb646-ee03-4571-8008-78dd48016cec
+d5686f58-b5c9-4f7a-ae2b-8b954ccf022a,stellar industries,stellar-industries,"{buyer,upfitter}",seller_to_upfitter,14d6eb87-8628-4a46-b88b-f5742df70b18
+bccf482b-cc9b-45fe-a57f-ed12c6c7afa9,mobility works,mobility-works,"{buyer,upfitter}",seller_to_upfitter,15379a62-4428-4d49-910e-12c6f02379a8
+d5c4ef0d-f557-414a-8893-f83c5b1309ab,stellar truck and trailer,stellar-truck-and-trailer,"{buyer,upfitter}",seller_to_upfitter,640c0d1d-827e-4971-a16c-eaec598a1dc3
+8b64c691-7a07-4045-a5c9-e29aa712b819,Time Manufacturing Company Inc,time-manufacturing-company-inc,"{upfitter,body_manufacturer,equipment_manufacturer}",seller_to_upfitter,2ee75249-3915-488c-81a8-00dc09047a7f
+b5e19ccf-97f3-42b9-adaf-6a5502c4420b,JERR DAN LLC,jerr-dan-llc,{buyer},seller_to_buyer,1d1d5ab0-010b-4708-bfbd-49be4516aa71
+6c90e052-2fc0-4046-9d08-46df4d90fa17,FED Delivery Services,fed-delivery-services,{buyer},seller_to_buyer,dd5385c4-2966-4153-a987-c72968cb77cf
